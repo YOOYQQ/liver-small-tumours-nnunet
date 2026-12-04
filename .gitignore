@@ -1,0 +1,16 @@
+# archives and large data
+*.tar.gz
+*.nii.gz
+*.pth
+val_images/
+pred_*/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# earlier MSD Lung screening (not part of this study)
+results/*_Dataset006_Lung.csv
+results/plans_Dataset006_Lung.json
+# personal notes
+*.txt.bak
+New Text Document.txt

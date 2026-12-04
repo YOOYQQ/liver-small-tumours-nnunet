@@ -1,0 +1,12 @@
+metric,3d_lowres,3d_fullres
+Tumour Dice (5 folds),0.584 ± 0.053,0.592 ± 0.053
+Liver Dice (5 folds),0.949 ± 0.019,0.936 ± 0.017
+Sensitivity <10 mm (n=395),0.427 ± 0.049,0.706 ± 0.078
+Sensitivity 10-20 mm (n=262),0.822 ± 0.035,0.917 ± 0.062
+Sensitivity 20-30 mm (n=103),0.885 ± 0.116,0.955 ± 0.063
+Sensitivity >=30 mm (n=93),0.953 ± 0.051,0.977 ± 0.034
+Sensitivity all (n=853),0.679 ± 0.068,0.837 ± 0.073
+"Sensitivity IoU≥0.5, all",0.413 ± 0.083,0.527 ± 0.083
+FP regions per case,0.65 ± 0.26,2.25 ± 0.63
+"Peak VRAM, training (GB, fold 0)",7.5,7.5
+"Inference time per case (s, fold 0)",6.6,57.1

@@ -1,0 +1,89 @@
+# Small liver tumours in nnU-Net: resolution vs context at fixed memory
+
+A 5-fold pilot on the MSD Liver dataset (131 CT scans, 853 tumours) comparing nnU-Net's **3d_fullres** and **3d_lowres** configurations, evaluated **per tumour and by tumour size**, not only by Dice.
+
+Both configurations train with the same patch and batch size, so they need the same GPU memory (**7.5 GB** peak). The comparison is therefore: *at a fixed memory budget, is it better to see fine detail (full resolution) or more context (downsampled images)?*
+
+![Sensitivity by tumour size](results/liver_sensitivity_by_size.png)
+
+## Key result
+
+At the same training memory, full resolution detects **71% of tumours under 10 mm versus 43%** for low resolution. Mean tumour Dice hardly changes (0.592 vs 0.584), because Dice is dominated by large tumours. The price is **3.5× more false-positive regions** and **8.7× slower inference**.
+
+| Metric | 3d_lowres | 3d_fullres |
+|---|---|---|
+| Tumour Dice (5 folds) | 0.584 ± 0.053 | 0.592 ± 0.053 |
+| Liver Dice (5 folds) | 0.949 ± 0.019 | 0.936 ± 0.017 |
+| Sensitivity <10 mm (n=395) | 0.427 ± 0.049 | **0.706 ± 0.078** |
+| Sensitivity 10–20 mm (n=262) | 0.822 ± 0.035 | **0.917 ± 0.062** |
+| Sensitivity 20–30 mm (n=103) | 0.885 ± 0.116 | 0.955 ± 0.063 |
+| Sensitivity ≥30 mm (n=93) | 0.953 ± 0.051 | 0.977 ± 0.034 |
+| Sensitivity, all tumours (n=853) | 0.679 ± 0.068 | **0.837 ± 0.073** |
+| Sensitivity IoU ≥ 0.5, all | 0.413 ± 0.083 | 0.527 ± 0.083 |
+| False-positive regions per case | **0.65 ± 0.26** | 2.25 ± 0.63 |
+| Peak VRAM, training (GB, fold 0) | 7.5 | 7.5 |
+| Inference time per case (s, fold 0) | **6.6** | 57.1 |
+
+Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any overlap" unless stated.
+
+**Paired view (same tumours, both models).** Tumours under 10 mm found by only one of the two models: 108 by fullres only, 5 by lowres only. For 10–20 mm: 27 vs 3. Above 30 mm: 2 vs 0. The advantage of full resolution grows as tumours get smaller and almost disappears for large tumours.
+
+### Interpretation
+- At fixed memory, **resolution matters more than context for small tumours**. The wider field of view of 3d_lowres does not make up for the detail lost by downsampling.
+- Full resolution is **not simply better**. It also produces more false alarms and is much slower. This is a trade-off, not a win, and it motivates the question of my research proposal: *can small-tumour sensitivity close to full resolution be reached at a lower memory, false-positive or time cost?*
+- Dice alone would have hidden this result: a 0.008 Dice difference hides a 28-point sensitivity gap on the smallest tumours.
+
+## Design
+
+| Item | Setting |
+|---|---|
+| Data | MSD Task03 Liver (from LiTS), 131 training scans, tumour = label 2 |
+| Models | nnU-Net v2, `3d_lowres` vs `3d_fullres`, default plans |
+| Training | `nnUNetTrainer_250epochs`, 5-fold cross-validation (nnU-Net default splits) |
+| Hardware | Rented 2× RTX 4090 (vast.ai); one configuration per GPU in parallel, about 2.2 h per fold |
+| Lesion | Connected region of label 2, 26-connectivity |
+| Size | Equivalent sphere diameter from voxel count and spacing |
+| Annotation specks | GT regions < 10 voxels or < 3 mm are not counted; predictions touching only a speck are ignored |
+| Detected | Any predicted tumour voxel overlaps the GT tumour (also reported: IoU ≥ 0.5) |
+| False positive | Predicted region ≥ 10 voxels touching no GT tumour voxel |
+| VRAM | `nvidia-smi` log during fold 0 training, peak per GPU |
+| Inference time | Fold 0 validation cases (27) predicted on one RTX 4090, one configuration after the other; includes model loading and export |
+
+## Limitations
+- One dataset and one training length (250 epochs). The trade-off may differ for other organs or longer training.
+- Fold-level statistics use only n = 5 folds. Lesions within a case are not independent (the 395 small tumours sit in 71 cases), so lesion-level p-values are a guide only.
+- "Any overlap" is a lenient detection criterion; the IoU ≥ 0.5 numbers show that boundaries of small tumours are still poor in both models.
+- VRAM was logged for fold 0 only, and inference time was measured once on fold 0 cases.
+- No post-processing or false-positive reduction was applied.
+- MSD Lung was screened first and dropped: most of its labelled regions were tiny annotation specks, leaving too few real small lesions.
+
+## Repository contents
+| File | Purpose |
+|---|---|
+| `lesion_stats.py` | Counts and sizes the GT tumours before training |
+| `lesion_eval_3d.py` | Lesion-level evaluation of the 5-fold validation predictions |
+| `summarize_liver.py` | Final table, Dice statistics and figure |
+| `cluster/` | Shell scripts used on the rented machine (training in parallel, timing) |
+| `logs/` | Training logs, `vram.csv`, `predict_time.txt` |
+| `results/` | GT lesion statistics, per-lesion and per-case evaluation, final table, figure |
+
+## Reproduce
+```bash
+pip install -r requirements.txt
+# nnU-Net data: MSD Task03_Liver converted to Dataset003_Liver
+nnUNetv2_plan_and_preprocess -d 3 -c 3d_lowres 3d_fullres
+# training: see cluster/run_parallel.sh (fold 0) and cluster/run_folds.sh (folds 1-4)
+python lesion_stats.py --dataset Dataset003_Liver --label 2
+python lesion_eval_3d.py
+python summarize_liver.py
+```
+Paths to `nnUNet_raw` and `nnUNet_results` are set at the top of each script.
+
+## Related work in this series
+- `kvasir-unet-ablation`: U-Net ablations and nnU-Net baseline on Kvasir-SEG, with lesion-level evaluation.
+- `hippocampus-2d-vs-3d`: nnU-Net 2d vs 3d_fullres on MSD Hippocampus.
+
+## References
+- Isensee F. et al. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. *Nature Methods* 18, 203–211 (2021).
+- Antonelli M. et al. The Medical Segmentation Decathlon. *Nature Communications* 13, 4128 (2022).
+- Bilic P. et al. The Liver Tumor Segmentation Benchmark (LiTS). *Medical Image Analysis* 84, 102680 (2023).

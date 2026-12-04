@@ -1,0 +1,2 @@
+3d_lowres 178 s, 27 cases
+3d_fullres 1542 s, 27 cases
