@@ -80,8 +80,8 @@ python summarize_liver.py
 Paths to `nnUNet_raw` and `nnUNet_results` are set at the top of each script.
 
 ## Related work in this series
-- `kvasir-unet-ablation`: U-Net ablations and nnU-Net baseline on Kvasir-SEG, with lesion-level evaluation.
-- `hippocampus-2d-vs-3d`: nnU-Net 2d vs 3d_fullres on MSD Hippocampus.
+- [kvasir-unet-ablation](https://github.com/YOOYQQ/kvasir-unet-ablation): U-Net ablations and nnU-Net baseline on Kvasir-SEG, where the lesion-level evaluation used here was first developed.
+- [hippocampus-2d-vs-3d](https://github.com/YOOYQQ/hippocampus-2d-vs-3d): nnU-Net 2d vs 3d_fullres on MSD Hippocampus, my first 3D experiment.
 
 ## References
 - Isensee F. et al. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. *Nature Methods* 18, 203–211 (2021).
