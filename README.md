@@ -10,6 +10,8 @@ Both configurations train with the same patch and batch size, so they need the s
 
 At the same training memory, full resolution detects **71% of tumours under 10 mm versus 43%** for low resolution. Mean tumour Dice hardly changes (0.592 vs 0.584), because Dice is dominated by large tumours. The price is **3.5× more false-positive regions** and **8.7× slower inference**.
 
+The gain is not free: when both models are brought to the **same false-positive rate** by removing small predicted regions, low resolution is as good or better (see [Sensitivity at a matched false-positive rate](#sensitivity-at-a-matched-false-positive-rate)). Full resolution reaches sensitivities that low resolution cannot, but only at a higher false-positive rate.
+
 | Metric | 3d_lowres | 3d_fullres |
 |---|---|---|
 | Tumour Dice (5 folds) | 0.584 ± 0.053 | 0.592 ± 0.053 |
@@ -28,11 +30,28 @@ Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any o
 
 **Paired view (same tumours, both models).** Tumours under 10 mm found by only one of the two models: 108 by fullres only, 5 by lowres only. For 10–20 mm: 27 vs 3. Above 30 mm: 2 vs 0. The advantage of full resolution grows as tumours get smaller and almost disappears for large tumours.
 
+## Sensitivity at a matched false-positive rate
+
+Predicted tumour regions below a volume threshold (0–500 mm³) were removed and the evaluation repeated (`fp_tradeoff.py`). Threshold 0 reproduces the table above.
+
+![Sensitivity vs false positives](results/liver_fp_tradeoff.png)
+
+| Configuration, min. region | Sensitivity <10 mm | Sensitivity, all | FP regions per case |
+|---|---|---|---|
+| 3d_lowres, 0 mm³ (none) | 0.427 ± 0.049 | 0.679 ± 0.068 | 0.65 ± 0.26 |
+| 3d_fullres, 0 mm³ (none) | 0.706 ± 0.078 | 0.837 ± 0.073 | 2.25 ± 0.63 |
+| 3d_fullres, 200 mm³ | 0.263 ± 0.037 | 0.631 ± 0.081 | 0.82 ± 0.27 |
+| 3d_fullres, 500 mm³ | 0.076 ± 0.026 | 0.498 ± 0.113 | 0.54 ± 0.13 |
+
+- Size filtering does not separate false positives from true small tumours: even at 500 mm³, 3d_fullres keeps 0.54 false-positive regions per case, while most small true tumours are removed.
+- Where the two curves overlap (about 0.5–0.8 FP per case), **3d_lowres has the higher sensitivity**, for small tumours and overall.
+- Full resolution therefore extends the curve to higher sensitivity at a higher false-positive rate; it does not move it upwards.
+
 ### Interpretation
-- At fixed memory, **resolution matters more than context for small tumours**. The wider field of view of 3d_lowres does not make up for the detail lost by downsampling.
-- Full resolution is **not simply better**. It also produces more false alarms and is much slower. This is a trade-off, not a win, and it motivates the question of my research proposal: *can small-tumour sensitivity close to full resolution be reached at a lower memory, false-positive or time cost?*
-- Dice alone would have hidden this result: a 0.008 Dice difference hides a 28-point sensitivity gap on the smallest tumours.
-- Full resolution is slightly worse on the liver itself (Dice 0.936 vs 0.949), consistent with lowres benefiting from wider context for large structures.
+- At its default operating point, full resolution finds far more small tumours. The wider field of view of 3d_lowres does not recover the detail lost by downsampling.
+- But the extra detections come with extra false alarms that a simple size rule cannot remove. Fine detail helps to *find* small tumours; telling them apart from look-alike regions seems to need context. This is the question of my research proposal: *how to combine full-resolution detail with enough context (e.g. attention, or a low-resolution stage) to raise small-tumour sensitivity without the false-positive and time cost?*
+- Full resolution is slightly worse on the liver itself (Dice 0.936 vs 0.949), consistent with low resolution benefiting from wider context for large structures.
+- Dice alone would have hidden all of this: a 0.008 Dice difference hides a 28-point sensitivity gap on the smallest tumours and a 3.5× difference in false positives.
 
 ## Design
 
@@ -55,7 +74,7 @@ Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any o
 - Fold-level statistics use only n = 5 folds. Lesions within a case are not independent (the 395 small tumours sit in 71 cases), so lesion-level p-values are a guide only.
 - "Any overlap" is a lenient detection criterion; the IoU ≥ 0.5 numbers show that boundaries of small tumours are still poor in both models.
 - VRAM was logged for fold 0 only, and inference time was measured once on fold 0 cases.
-- No post-processing or false-positive reduction was applied.
+- Operating points were varied only by removing small predicted regions. A threshold on the predicted probability (a full FROC analysis) could give a different picture; it needs predictions saved with probabilities.
 - MSD Lung was screened first and dropped: most of its labelled regions were tiny annotation specks, leaving too few real small lesions.
 
 ## Repository contents
@@ -64,6 +83,7 @@ Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any o
 | `lesion_stats.py` | Counts and sizes the GT tumours before training |
 | `lesion_eval_3d.py` | Lesion-level evaluation of the 5-fold validation predictions |
 | `summarize_liver.py` | Final table, Dice statistics and figure |
+| `fp_tradeoff.py` | Sensitivity vs false positives when small predicted regions are removed |
 | `cluster/` | Shell scripts used on the rented machine (training in parallel, timing) |
 | `logs/` | Training logs, `vram.csv`, `predict_time.txt` |
 | `results/` | GT lesion statistics, per-lesion and per-case evaluation, final table, figure |
@@ -77,8 +97,12 @@ nnUNetv2_plan_and_preprocess -d 3 -c 3d_lowres 3d_fullres
 python lesion_stats.py --dataset Dataset003_Liver --label 2
 python lesion_eval_3d.py
 python summarize_liver.py
+python fp_tradeoff.py
 ```
 Paths to `nnUNet_raw` and `nnUNet_results` are set at the top of each script.
+
+## Next step
+nnU-Net's `3d_cascade_fullres` runs full resolution with the low-resolution prediction as extra input, i.e. detail plus context. Comparing it with the two configurations here, at matched false-positive rates, is the direct test of the explanation above.
 
 ## Related work in this series
 - [kvasir-unet-ablation](https://github.com/YOOYQQ/kvasir-unet-ablation): U-Net ablations and nnU-Net baseline on Kvasir-SEG, where the lesion-level evaluation used here was first developed.
