@@ -32,6 +32,7 @@ Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any o
 - At fixed memory, **resolution matters more than context for small tumours**. The wider field of view of 3d_lowres does not make up for the detail lost by downsampling.
 - Full resolution is **not simply better**. It also produces more false alarms and is much slower. This is a trade-off, not a win, and it motivates the question of my research proposal: *can small-tumour sensitivity close to full resolution be reached at a lower memory, false-positive or time cost?*
 - Dice alone would have hidden this result: a 0.008 Dice difference hides a 28-point sensitivity gap on the smallest tumours.
+- Full resolution is slightly worse on the liver itself (Dice 0.936 vs 0.949), consistent with lowres benefiting from wider context for large structures.
 
 ## Design
 
