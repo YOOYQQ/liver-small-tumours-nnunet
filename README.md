@@ -1,4 +1,6 @@
 # Small liver tumours in nnU-Net: resolution vs context at fixed memory
+**Author:** Yousif Al-Qaysi, Baghdad, Iraq · <Teamng2023@Gmail.com>  
+Research interest: small-lesion detection in 3D medical image segmentation.
 
 A 5-fold pilot on the MSD Liver dataset (131 CT scans, 853 tumours) comparing nnU-Net's **3d_fullres** and **3d_lowres** configurations, evaluated **per tumour and by tumour size**, not only by Dice.
 
@@ -44,7 +46,7 @@ Predicted tumour regions below a volume threshold (0–500 mm³) were removed an
 | 3d_fullres, 500 mm³ | 0.076 ± 0.026 | 0.498 ± 0.113 | 0.54 ± 0.13 |
 
 - Size filtering does not separate false positives from true small tumours: even at 500 mm³, 3d_fullres keeps 0.54 false-positive regions per case, while most small true tumours are removed.
-- Where the two curves overlap (about 0.5–0.8 FP per case), **3d_lowres has the higher sensitivity**, for small tumours and overall.
+- Where the two curves overlap (about 0.55–0.65 FP per case), **3d_lowres has the higher sensitivity**, for small tumours and overall. It stays ahead even when 3d_fullres is allowed more false positives: at 0.82 FP per case (200 mm³), 3d_fullres finds 0.26 of tumours under 10 mm, against 0.43 for 3d_lowres at 0.65.
 - Full resolution therefore extends the curve to higher sensitivity at a higher false-positive rate; it does not move it upwards.
 
 ### Interpretation
