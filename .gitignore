@@ -14,3 +14,5 @@ results/plans_Dataset006_Lung.json
 # personal notes
 *.txt.bak
 New Text Document.txt
+results/gt_cases.csv
+results/gt_lesions.csv
