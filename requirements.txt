@@ -1,5 +1,5 @@
-matplotlib                    3.11.2
-nnunetv2                      2.8.1
-numpy                         2.4.6
-scipy                         1.17.1
-simpleitk                     2.5.8
+nnunetv2==2.8.1
+numpy==2.4.6
+scipy==1.17.1
+SimpleITK==2.5.8
+matplotlib==3.11.2
