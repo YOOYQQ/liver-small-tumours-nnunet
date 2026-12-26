@@ -32,6 +32,12 @@ Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any o
 
 **Paired view (same tumours, both models).** Tumours under 10 mm found by only one of the two models: 108 by fullres only, 5 by lowres only. For 10–20 mm: 27 vs 3. Above 30 mm: 2 vs 0. The advantage of full resolution grows as tumours get smaller and almost disappears for large tumours.
 
+### Example case
+
+![Example case](results/liver_example.png)
+
+*One selected case (liver_63), not a typical one. (a) A 6.9 mm tumour found by 3d_fullres and missed by 3d_lowres. (b) A false alarm from 3d_fullres: a slightly darker area with no tumour in the ground truth. Solid blue: ground truth. Dashed orange: prediction.*
+
 ### How sure are these differences?
 
 The table shows the 3d_fullres result minus the 3d_lowres result, so a positive number means 3d_fullres is higher. To get the 95% confidence intervals, I resampled the patients 10,000 times, not the single tumours, because one patient can have many tumours. Here all tumours are counted together, so the difference for small tumours is 0.261, while the average over the 5 folds in the first table gives 0.279.
@@ -104,6 +110,8 @@ Predicted tumour regions below a volume threshold (0–500 mm³) were removed an
 | `cluster/` | Shell scripts used on the rented machine (training in parallel, timing) |
 | `logs/` | Training logs, `vram.csv`, `predict_time.txt` |
 | `results/` | GT lesion statistics, per-lesion and per-case evaluation, final table, figure |
+| `bootstrap_by_case.py` | 95% confidence intervals by resampling patients |
+| `make_example_figure.py` | Example figure: one small tumour and one false alarm |
 
 ## Reproduce
 ```bash
