@@ -32,6 +32,21 @@ Values are mean ± SD over the 5 cross-validation folds. Sensitivity uses "any o
 
 **Paired view (same tumours, both models).** Tumours under 10 mm found by only one of the two models: 108 by fullres only, 5 by lowres only. For 10–20 mm: 27 vs 3. Above 30 mm: 2 vs 0. The advantage of full resolution grows as tumours get smaller and almost disappears for large tumours.
 
+### How sure are these differences?
+
+The table shows the 3d_fullres result minus the 3d_lowres result, so a positive number means 3d_fullres is higher. To get the 95% confidence intervals, I resampled the patients 10,000 times, not the single tumours, because one patient can have many tumours. Here all tumours are counted together, so the difference for small tumours is 0.261, while the average over the 5 folds in the first table gives 0.279.
+
+| Measure | Cases | Tumours | Difference | 95% CI |
+|---|---|---|---|---|
+| Sensitivity <10 mm | 71 | 395 | +0.261 | +0.196 to +0.312 |
+| Sensitivity 10–20 mm | 83 | 262 | +0.092 | +0.059 to +0.129 |
+| Sensitivity 20–30 mm | 50 | 103 | +0.068 | +0.017 to +0.135 |
+| Sensitivity ≥30 mm | 48 | 93 | +0.022 | +0.000 to +0.058 |
+| Sensitivity, all tumours | 118 | 853 | +0.159 | +0.127 to +0.189 |
+| False-positive regions per case | 131 | – | +1.595 | +1.122 to +2.137 |
+
+Script: `bootstrap_by_case.py`
+
 ## Sensitivity at a matched false-positive rate
 
 Predicted tumour regions below a volume threshold (0–500 mm³) were removed and the evaluation repeated (`fp_tradeoff.py`). Threshold 0 reproduces the table above.
