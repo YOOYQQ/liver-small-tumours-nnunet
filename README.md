@@ -117,7 +117,7 @@ python summarize_liver.py
 python fp_tradeoff.py
 ```
 Paths to `nnUNet_raw` and `nnUNet_results` are set at the top of each script.
-
+The versions in `requirements.txt` are from my own PC, where I ran the evaluation. Training ran on a rented machine.
 ## Next step
 nnU-Net's `3d_cascade_fullres` runs full resolution with the low-resolution prediction as extra input, i.e. detail plus context. Comparing it with the two configurations here, at matched false-positive rates, is the direct test of the explanation above.
 
