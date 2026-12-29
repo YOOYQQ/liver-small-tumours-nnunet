@@ -1,0 +1,49 @@
+score,size_group,fp_per_case,a,b,sens_a,sens_b,a_minus_b,ci_low,ci_high
+max,<10 mm,0.5,3d_fullres,3d_lowres,0.4,0.392,0.008,-0.079,0.107
+max,<10 mm,0.5,3d_cascade_fullres,3d_lowres,0.228,0.392,-0.165,-0.271,-0.017
+max,<10 mm,0.5,3d_cascade_fullres,3d_fullres,0.228,0.4,-0.172,-0.279,-0.046
+max,<10 mm,0.65,3d_fullres,3d_lowres,0.476,0.428,0.048,-0.045,0.13
+max,<10 mm,0.65,3d_cascade_fullres,3d_lowres,0.322,0.428,-0.106,-0.239,0.038
+max,<10 mm,0.65,3d_cascade_fullres,3d_fullres,0.322,0.476,-0.154,-0.275,-0.033
+max,<10 mm,1,3d_fullres,3d_lowres,0.562,nan,nan,,
+max,<10 mm,1,3d_cascade_fullres,3d_lowres,0.463,nan,nan,,
+max,<10 mm,1,3d_cascade_fullres,3d_fullres,0.463,0.562,-0.099,-0.221,-0.002
+max,<10 mm,2,3d_fullres,3d_lowres,0.673,nan,nan,,
+max,<10 mm,2,3d_cascade_fullres,3d_lowres,0.6,nan,nan,,
+max,<10 mm,2,3d_cascade_fullres,3d_fullres,0.6,0.673,-0.073,-0.136,-0.019
+max,all,0.5,3d_fullres,3d_lowres,0.628,0.649,-0.021,-0.088,0.052
+max,all,0.5,3d_cascade_fullres,3d_lowres,0.345,0.649,-0.305,-0.408,-0.131
+max,all,0.5,3d_cascade_fullres,3d_fullres,0.345,0.628,-0.284,-0.384,-0.128
+max,all,0.65,3d_fullres,3d_lowres,0.688,0.678,0.011,-0.054,0.074
+max,all,0.65,3d_cascade_fullres,3d_lowres,0.463,0.678,-0.215,-0.364,-0.022
+max,all,0.65,3d_cascade_fullres,3d_fullres,0.463,0.688,-0.225,-0.36,-0.06
+max,all,1,3d_fullres,3d_lowres,0.756,nan,nan,,
+max,all,1,3d_cascade_fullres,3d_lowres,0.688,nan,nan,,
+max,all,1,3d_cascade_fullres,3d_fullres,0.688,0.756,-0.068,-0.227,-0.001
+max,all,2,3d_fullres,3d_lowres,0.814,nan,nan,,
+max,all,2,3d_cascade_fullres,3d_lowres,0.781,nan,nan,,
+max,all,2,3d_cascade_fullres,3d_fullres,0.781,0.814,-0.033,-0.073,0.004
+mean,<10 mm,0.5,3d_fullres,3d_lowres,0.41,0.4,0.01,-0.074,0.113
+mean,<10 mm,0.5,3d_cascade_fullres,3d_lowres,0.377,0.4,-0.023,-0.105,0.052
+mean,<10 mm,0.5,3d_cascade_fullres,3d_fullres,0.377,0.41,-0.033,-0.131,0.033
+mean,<10 mm,0.65,3d_fullres,3d_lowres,0.473,0.43,0.043,-0.031,0.132
+mean,<10 mm,0.65,3d_cascade_fullres,3d_lowres,0.413,0.43,-0.018,-0.09,0.079
+mean,<10 mm,0.65,3d_cascade_fullres,3d_fullres,0.413,0.473,-0.061,-0.147,0.018
+mean,<10 mm,1,3d_fullres,3d_lowres,0.572,nan,nan,,
+mean,<10 mm,1,3d_cascade_fullres,3d_lowres,0.511,nan,nan,,
+mean,<10 mm,1,3d_cascade_fullres,3d_fullres,0.511,0.572,-0.061,-0.144,0.016
+mean,<10 mm,2,3d_fullres,3d_lowres,0.691,nan,nan,,
+mean,<10 mm,2,3d_cascade_fullres,3d_lowres,0.61,nan,nan,,
+mean,<10 mm,2,3d_cascade_fullres,3d_fullres,0.61,0.691,-0.081,-0.137,-0.024
+mean,all,0.5,3d_fullres,3d_lowres,0.64,0.658,-0.018,-0.095,0.055
+mean,all,0.5,3d_cascade_fullres,3d_lowres,0.61,0.658,-0.048,-0.115,0.005
+mean,all,0.5,3d_cascade_fullres,3d_fullres,0.61,0.64,-0.03,-0.107,0.036
+mean,all,0.65,3d_fullres,3d_lowres,0.691,0.68,0.011,-0.048,0.072
+mean,all,0.65,3d_cascade_fullres,3d_lowres,0.641,0.68,-0.039,-0.091,0.028
+mean,all,0.65,3d_cascade_fullres,3d_fullres,0.641,0.691,-0.049,-0.11,0.018
+mean,all,1,3d_fullres,3d_lowres,0.76,nan,nan,,
+mean,all,1,3d_cascade_fullres,3d_lowres,0.717,nan,nan,,
+mean,all,1,3d_cascade_fullres,3d_fullres,0.717,0.76,-0.042,-0.093,0.013
+mean,all,2,3d_fullres,3d_lowres,0.822,nan,nan,,
+mean,all,2,3d_cascade_fullres,3d_lowres,0.783,nan,nan,,
+mean,all,2,3d_cascade_fullres,3d_fullres,0.783,0.822,-0.039,-0.075,0.0

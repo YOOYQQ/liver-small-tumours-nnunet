@@ -1,0 +1,60 @@
+12-28 12:55  download
+12-28 13:26  preprocessing
+12-28 14:08  setup finished
+12-28 14:14  test: one epoch of 3d_lowres and its validation
+12-28 14:33  test PASSED
+12-28 14:33  start: 2 GPU(s), 24 data loading processes each
+12-28 14:33  GPU 0  3d_lowres fold 0  training
+12-28 14:35  GPU 1  3d_lowres fold 1  training
+12-28 14:36  GPU 1  3d_lowres fold 1  FAILED. Read logs_run2/log_3d_lowres_f1.txt
+12-28 14:36  GPU 1  3d_lowres fold 2  training
+12-28 14:36  GPU 1  3d_lowres fold 2  FAILED. Read logs_run2/log_3d_lowres_f2.txt
+12-28 14:36  GPU 1  3d_lowres fold 3  training
+12-28 14:36  GPU 1  3d_lowres fold 3  FAILED. Read logs_run2/log_3d_lowres_f3.txt
+12-28 14:36  GPU 1  3d_lowres fold 4  training
+12-28 14:36  GPU 1  3d_lowres fold 4  FAILED. Read logs_run2/log_3d_lowres_f4.txt
+12-28 14:36  GPU 1  3d_fullres fold 0  training
+12-28 14:37  GPU 1  3d_fullres fold 0  FAILED. Read logs_run2/log_3d_fullres_f0.txt
+12-28 14:37  GPU 1  3d_fullres fold 1  training
+12-28 14:37  GPU 1  3d_fullres fold 1  FAILED. Read logs_run2/log_3d_fullres_f1.txt
+12-28 14:37  GPU 1  3d_fullres fold 2  training
+12-28 14:37  GPU 1  3d_fullres fold 2  FAILED. Read logs_run2/log_3d_fullres_f2.txt
+12-28 14:37  GPU 1  3d_fullres fold 3  training
+12-28 14:37  GPU 1  3d_fullres fold 3  FAILED. Read logs_run2/log_3d_fullres_f3.txt
+12-28 14:37  GPU 1  3d_fullres fold 4  training
+12-28 14:37  GPU 1  3d_fullres fold 4  FAILED. Read logs_run2/log_3d_fullres_f4.txt
+12-28 14:37  3d_cascade_fullres fold 0 skipped: a 3d_lowres fold failed
+12-28 14:37  3d_cascade_fullres fold 1 skipped: a 3d_lowres fold failed
+12-28 14:37  3d_cascade_fullres fold 2 skipped: a 3d_lowres fold failed
+12-28 14:37  3d_cascade_fullres fold 3 skipped: a 3d_lowres fold failed
+12-28 14:37  3d_cascade_fullres fold 4 skipped: a 3d_lowres fold failed
+12-28 16:46  GPU 0  3d_lowres fold 0  DONE  Mean Validation Dice:  0.7757655019499983
+12-28 19:45  start: 2 GPU(s), 12 data loading processes each
+12-28 19:45  GPU 0  3d_lowres fold 1  training
+12-28 19:47  GPU 1  3d_lowres fold 2  training
+12-28 21:58  GPU 0  3d_lowres fold 1  DONE  Mean Validation Dice:  0.7558958099152382
+12-28 21:58  GPU 0  3d_lowres fold 3  training
+12-28 21:59  GPU 1  3d_lowres fold 2  DONE  Mean Validation Dice:  0.7822391174057057
+12-28 21:59  GPU 1  3d_lowres fold 4  training
+12-29 00:10  GPU 0  3d_lowres fold 3  DONE  Mean Validation Dice:  0.7896566543493236
+12-29 00:10  GPU 0  3d_fullres fold 0  training
+12-29 00:12  GPU 1  3d_lowres fold 4  DONE  Mean Validation Dice:  0.7417107440864862
+12-29 00:12  GPU 1  3d_fullres fold 1  training
+12-29 02:33  GPU 0  3d_fullres fold 0  DONE  Mean Validation Dice:  0.7782237975254997
+12-29 02:33  GPU 0  3d_fullres fold 2  training
+12-29 02:39  GPU 1  3d_fullres fold 1  DONE  Mean Validation Dice:  0.7591171985903924
+12-29 02:39  GPU 1  3d_fullres fold 3  training
+12-29 05:01  GPU 0  3d_fullres fold 2  DONE  Mean Validation Dice:  0.7431778301277427
+12-29 05:01  GPU 0  3d_fullres fold 4  training
+12-29 05:04  GPU 1  3d_fullres fold 3  DONE  Mean Validation Dice:  0.7863462872592099
+12-29 05:04  GPU 1  3d_cascade_fullres fold 0  training
+12-29 07:27  GPU 0  3d_fullres fold 4  DONE  Mean Validation Dice:  0.7527642191749773
+12-29 07:27  GPU 0  3d_cascade_fullres fold 1  training
+12-29 07:31  GPU 1  3d_cascade_fullres fold 0  DONE  Mean Validation Dice:  0.771614238453695
+12-29 07:31  GPU 1  3d_cascade_fullres fold 2  training
+12-29 09:57  GPU 0  3d_cascade_fullres fold 1  DONE  Mean Validation Dice:  0.7743553036353226
+12-29 09:57  GPU 0  3d_cascade_fullres fold 3  training
+12-29 10:03  GPU 1  3d_cascade_fullres fold 2  DONE  Mean Validation Dice:  0.7471255192226212
+12-29 10:03  GPU 1  3d_cascade_fullres fold 4  training
+12-29 12:24  GPU 0  3d_cascade_fullres fold 3  DONE  Mean Validation Dice:  0.8117436611704596
+12-29 12:32  GPU 1  3d_cascade_fullres fold 4  DONE  Mean Validation Dice:  0.747326300157603

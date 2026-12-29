@@ -164,7 +164,8 @@ worker () {      # one per GPU: takes the next free job until none is left
       while lowres_ready; r=$?; [ $r = 1 ]; do sleep ${WAIT:-60}; done
       [ $r = 2 ] && { say "$cfg fold $f skipped: a 3d_lowres fold failed"; continue; }
     fi
-    run_job $gpu $cfg $f
+    for try in 1 2; do rm -f $LOGS/failed_${cfg}_f$f; run_job $gpu $cfg $f; [ -f $LOGS/done_${cfg}_f$f ] && break; sleep ${RETRY:-60}; done
+    [ -f $LOGS/done_${cfg}_f$f ] || { say "GPU $gpu stopped after two failures"; return; }
   done
 }
 
@@ -173,8 +174,9 @@ train () {
   exec 9> $LOGS/running; flock -n 9 || { echo "Already running. See: bash cluster/retrain_all.sh status"; exit 1; }
   trap 'trap - INT TERM; echo "stopped"; kill 0' INT TERM      # Ctrl+C also stops the trainings
   rm -rf $LOGS/lock $LOGS/failed_*; mkdir $LOGS/lock
-  if [ -z "$nnUNet_n_proc_DA" ]; then                # data loading processes per training; the first run used 24
-    local n=$(($(n_cpu) / GPUS - 2)); [ $n -gt 24 ] && n=24; [ $n -lt 6 ] && n=6; export nnUNet_n_proc_DA=$n
+  if [ -z "$nnUNet_n_proc_DA" ]; then                # data loading processes per training
+    # 24 as in the first run failed with two trainings: too many threads for the limit of the rented container
+    local n=$(($(n_cpu) / GPUS - 2)); [ $n -gt 12 ] && n=12; [ $n -lt 6 ] && n=6; export nnUNet_n_proc_DA=$n
   fi
   say "start: $GPUS GPU(s), $nnUNet_n_proc_DA data loading processes each"
   nvidia-smi --query-gpu=timestamp,index,memory.used --format=csv -l 10 >> $LOGS/vram.csv 2>/dev/null 9>&- &

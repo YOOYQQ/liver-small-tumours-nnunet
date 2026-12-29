@@ -1,0 +1,3025 @@
+
+############################
+INFO: You are using the old nnU-Net default plans. We have updated our recommendations. Please consider using those instead! Read more here: https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/resenc_presets.md
+############################
+
+Using device: cuda:0
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-12-28 14:37:27.543840: Using torch.compile...
+2026-12-28 14:37:28.659818: do_dummy_2d_data_aug: False
+2026-12-28 14:37:28.660275: Using splits from existing split file: /workspace/nnUNet/nnUNet_preprocessed/Dataset003_Liver/splits_final.json
+2026-12-28 14:37:28.660439: The split file contains 5 splits.
+2026-12-28 14:37:28.660488: Desired fold for training: 2
+2026-12-28 14:37:28.660556: This split has 105 training and 26 validation cases.
+OpenBLAS blas_thread_init: pthread_create failed for thread 13 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 14 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 15 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 16 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 17 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 18 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 19 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 20 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 21 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 22 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 23 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 24 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 25 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 26 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 27 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 28 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 29 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 30 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 31 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 32 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 33 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 34 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 35 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 36 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 37 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 38 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 39 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 40 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 41 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 42 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 43 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 44 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 45 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 46 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 47 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 48 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 49 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 50 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 51 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 52 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 53 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 54 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 55 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 56 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 57 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 58 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 59 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 60 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 61 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 62 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 63 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+Process Process-22:
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 98, in producer
+    with threadpool_limits(1, None):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1293, in __init__
+    super().__init__(ThreadpoolController(), limits=limits, user_api=user_api)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1109, in __init__
+    self._set_threadpool_limits()
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1191, in _set_threadpool_limits
+    lib_controller.set_num_threads(num_threads)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 576, in set_num_threads
+    return self.set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 563, in set_num_threads
+    return self._real_set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 601, in _real_set_num_threads
+    return set_num_threads_func(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+using pin_memory on device 0
+OpenBLAS blas_thread_init: pthread_create failed for thread 4 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 5 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 6 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 7 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 8 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 9 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 10 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 11 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 12 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 13 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 14 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 15 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 16 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 17 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 18 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 19 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 20 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 21 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 5 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 22 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 23 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 6 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 24 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 7 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 25 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 8 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 9 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: pthread_create failed for thread 26 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 10 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 27 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 11 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 28 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 12 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 29 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 13 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 30 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 14 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 31 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 15 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 32 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 16 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 33 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 34 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 17 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 35 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 18 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 36 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: pthread_create failed for thread 19 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 37 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: pthread_create failed for thread 20 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 38 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 21 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 39 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 22 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 40 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 23 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 41 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 24 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 42 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 25 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 43 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 26 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 44 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 27 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 45 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 28 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 46 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 29 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 47 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 30 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 48 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 31 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 49 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 32 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 50 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 33 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 51 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 34 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 52 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 35 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 53 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 36 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 54 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 37 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 55 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 38 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 56 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 39 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 57 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 40 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 58 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: pthread_create failed for thread 41 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 59 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 42 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 60 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 43 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 61 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 44 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 62 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 45 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 63 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 46 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 47 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 48 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 49 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 50 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 51 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 52 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 53 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+Process Process-24:
+OpenBLAS blas_thread_init: pthread_create failed for thread 54 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 55 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 56 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 57 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 58 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 59 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 60 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 61 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 62 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 63 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+Process Process-23:
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 98, in producer
+    with threadpool_limits(1, None):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1293, in __init__
+    super().__init__(ThreadpoolController(), limits=limits, user_api=user_api)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1109, in __init__
+    self._set_threadpool_limits()
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1191, in _set_threadpool_limits
+    lib_controller.set_num_threads(num_threads)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 576, in set_num_threads
+    return self.set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 563, in set_num_threads
+    return self._real_set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 601, in _real_set_num_threads
+    return set_num_threads_func(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 98, in producer
+    with threadpool_limits(1, None):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1293, in __init__
+    super().__init__(ThreadpoolController(), limits=limits, user_api=user_api)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1109, in __init__
+    self._set_threadpool_limits()
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1191, in _set_threadpool_limits
+    lib_controller.set_num_threads(num_threads)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 576, in set_num_threads
+    return self.set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 563, in set_num_threads
+    return self._real_set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 601, in _real_set_num_threads
+    return set_num_threads_func(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Exception in thread Thread-1 (results_loop):
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/venv/main/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 216, in results_loop
+    raise e
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 189, in results_loop
+    raise RuntimeError("One or more background workers are no longer alive. Exiting. Please check the "
+RuntimeError: One or more background workers are no longer alive. Exiting. Please check the print statements above for the actual error message
+OpenBLAS blas_thread_init: pthread_create failed for thread 29 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 30 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 31 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 32 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 33 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 34 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 35 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 36 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 37 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 38 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 39 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 40 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 41 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 42 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 43 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 44 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 42 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 45 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 43 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 44 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 46 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 45 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 47 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 46 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 48 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 47 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 49 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 48 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 50 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 49 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 51 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 50 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 52 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 51 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 53 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 52 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 54 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 53 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 55 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 54 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 56 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 55 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 57 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 56 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 58 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 57 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 59 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 58 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 60 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 59 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 61 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: pthread_create failed for thread 60 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 62 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 61 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 63 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 62 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+OpenBLAS blas_thread_init: pthread_create failed for thread 63 of 64: Resource temporarily unavailable
+OpenBLAS blas_thread_init: ensure that your address space and process count limits are big enough (ulimit -a)
+OpenBLAS blas_thread_init: or set a smaller OPENBLAS_NUM_THREADS to fit into what you have available
+OpenBLAS blas_thread_init: RLIMIT_NPROC -1 current, -1 max
+Process Process-29:
+Process Process-30:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 98, in producer
+    with threadpool_limits(1, None):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1293, in __init__
+    super().__init__(ThreadpoolController(), limits=limits, user_api=user_api)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1109, in __init__
+    self._set_threadpool_limits()
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1191, in _set_threadpool_limits
+    lib_controller.set_num_threads(num_threads)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 563, in set_num_threads
+    return self._real_set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 601, in _real_set_num_threads
+    return set_num_threads_func(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/venv/main/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 98, in producer
+    with threadpool_limits(1, None):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1293, in __init__
+    super().__init__(ThreadpoolController(), limits=limits, user_api=user_api)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1109, in __init__
+    self._set_threadpool_limits()
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 1191, in _set_threadpool_limits
+    lib_controller.set_num_threads(num_threads)
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 576, in set_num_threads
+    return self.set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 563, in set_num_threads
+    return self._real_set_num_threads(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/threadpoolctl.py", line 601, in _real_set_num_threads
+    return set_num_threads_func(num_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Exception in background worker 1:
+ can't start new thread
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 126, in producer
+    queue.put(item, timeout=wait_time)
+  File "/venv/main/lib/python3.12/multiprocessing/queues.py", line 94, in put
+    self._start_thread()
+  File "/venv/main/lib/python3.12/multiprocessing/queues.py", line 192, in _start_thread
+    self._thread.start()
+  File "/venv/main/lib/python3.12/threading.py", line 994, in start
+    _start_new_thread(self._bootstrap, ())
+RuntimeError: can't start new thread
+using pin_memory on device 0
+Traceback (most recent call last):
+  File "/venv/main/bin/nnUNetv2_train", line 6, in <module>
+    sys.exit(run_training_entry())
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/nnunetv2/run/run_training.py", line 259, in run_training_entry
+    run_training(args.dataset_name_or_id, args.configuration, args.fold, args.tr, args.p, args.pretrained_weights,
+  File "/venv/main/lib/python3.12/site-packages/nnunetv2/run/run_training.py", line 200, in run_training
+    nnunet_trainer.run_training()
+  File "/venv/main/lib/python3.12/site-packages/nnunetv2/training/nnUNetTrainer/nnUNetTrainer.py", line 1418, in run_training
+    self.on_train_start()
+  File "/venv/main/lib/python3.12/site-packages/nnunetv2/training/nnUNetTrainer/nnUNetTrainer.py", line 946, in on_train_start
+    self.dataloader_train, self.dataloader_val = self.get_dataloaders()
+                                                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/nnunetv2/training/nnUNetTrainer/nnUNetTrainer.py", line 735, in get_dataloaders
+    _ = next(mt_gen_val)
+        ^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 284, in __next__
+    item = self.__get_next_item()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/batchgenerators/dataloading/nondet_multi_threaded_augmenter.py", line 270, in __get_next_item
+    raise RuntimeError("A background worker or the thread collecting their batches failed. Exiting. Please "
+RuntimeError: A background worker or the thread collecting their batches failed. Exiting. Please check the output above for the actual error message
+
+############################
+INFO: You are using the old nnU-Net default plans. We have updated our recommendations. Please consider using those instead! Read more here: https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/resenc_presets.md
+############################
+
+Using device: cuda:0
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-12-29 02:33:44.088482: Using torch.compile...
+2026-12-29 02:33:45.157494: do_dummy_2d_data_aug: False
+2026-12-29 02:33:45.157958: Using splits from existing split file: /workspace/nnUNet/nnUNet_preprocessed/Dataset003_Liver/splits_final.json
+2026-12-29 02:33:45.158131: The split file contains 5 splits.
+2026-12-29 02:33:45.158185: Desired fold for training: 2
+2026-12-29 02:33:45.158229: This split has 105 training and 26 validation cases.
+using pin_memory on device 0
+using pin_memory on device 0
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [128, 128, 128], 'median_image_size_in_voxels': [482.0, 512.0, 512.0], 'spacing': [1.0, 0.767578125, 0.767578125], 'normalization_schemes': ['CTNormalization'], 'use_mask_for_norm': [False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.PlainConvUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_conv_per_stage': [2, 2, 2, 2, 2, 2], 'n_conv_per_stage_decoder': [2, 2, 2, 2, 2], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': True} 
+
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset003_Liver', 'plans_name': 'nnUNetPlans', 'original_median_spacing_after_transp': [1.0, 0.767578125, 0.767578125], 'original_median_shape_after_transp': [432, 512, 512], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'ExperimentPlanner', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 5420.0, 'mean': 99.48018646240234, 'median': 101.0, 'min': -983.0, 'percentile_00_5': -15.0, 'percentile_99_5': 197.0, 'std': 37.13841247558594}}} 
+
+2026-12-29 02:33:47.528289: Unable to plot network architecture: nnUNet_compile is enabled!
+2026-12-29 02:33:47.594313: 
+2026-12-29 02:33:47.594432: Epoch 0
+2026-12-29 02:33:47.597642: Current learning rate: 0.01
+2026-12-29 02:34:23.020034: train_loss 0.0587
+2026-12-29 02:34:23.020349: val_loss -0.044
+2026-12-29 02:34:23.020447: Pseudo dice [np.float32(0.7358), np.float32(0.0)]
+2026-12-29 02:34:23.020559: Epoch time: 35.43 s
+2026-12-29 02:34:23.020632: Yayy! New best EMA pseudo Dice: 0.367900013923645
+2026-12-29 02:34:24.092430: 
+2026-12-29 02:34:24.092801: Epoch 1
+2026-12-29 02:34:24.092933: Current learning rate: 0.00996
+2026-12-29 02:34:50.741894: train_loss -0.1273
+2026-12-29 02:34:50.742197: val_loss 0.0418
+2026-12-29 02:34:50.742287: Pseudo dice [np.float32(0.7328), np.float32(0.0)]
+2026-12-29 02:34:50.742379: Epoch time: 26.65 s
+2026-12-29 02:34:51.726776: 
+2026-12-29 02:34:51.727274: Epoch 2
+2026-12-29 02:34:51.727603: Current learning rate: 0.00993
+2026-12-29 02:35:18.612470: train_loss -0.133
+2026-12-29 02:35:18.612781: val_loss -0.2204
+2026-12-29 02:35:18.612918: Pseudo dice [np.float32(0.8382), np.float32(0.3545)]
+2026-12-29 02:35:18.613021: Epoch time: 26.89 s
+2026-12-29 02:35:18.613091: Yayy! New best EMA pseudo Dice: 0.3905999958515167
+2026-12-29 02:35:19.813324: 
+2026-12-29 02:35:19.813533: Epoch 3
+2026-12-29 02:35:19.813856: Current learning rate: 0.00989
+2026-12-29 02:35:46.504620: train_loss -0.2276
+2026-12-29 02:35:46.504853: val_loss -0.2038
+2026-12-29 02:35:46.504934: Pseudo dice [np.float32(0.8651), np.float32(0.2716)]
+2026-12-29 02:35:46.505033: Epoch time: 26.69 s
+2026-12-29 02:35:46.505100: Yayy! New best EMA pseudo Dice: 0.4083999991416931
+2026-12-29 02:35:47.672247: 
+2026-12-29 02:35:47.672572: Epoch 4
+2026-12-29 02:35:47.672705: Current learning rate: 0.00986
+2026-12-29 02:36:14.372415: train_loss -0.2333
+2026-12-29 02:36:14.372693: val_loss -0.2843
+2026-12-29 02:36:14.372777: Pseudo dice [np.float32(0.8705), np.float32(0.3737)]
+2026-12-29 02:36:14.372868: Epoch time: 26.7 s
+2026-12-29 02:36:14.372936: Yayy! New best EMA pseudo Dice: 0.42969998717308044
+2026-12-29 02:36:15.552921: 
+2026-12-29 02:36:15.553189: Epoch 5
+2026-12-29 02:36:15.553310: Current learning rate: 0.00982
+2026-12-29 02:36:42.221737: train_loss -0.3057
+2026-12-29 02:36:42.222002: val_loss -0.1274
+2026-12-29 02:36:42.222088: Pseudo dice [np.float32(0.7927), np.float32(0.3468)]
+2026-12-29 02:36:42.222184: Epoch time: 26.67 s
+2026-12-29 02:36:42.222256: Yayy! New best EMA pseudo Dice: 0.44369998574256897
+2026-12-29 02:36:43.382058: 
+2026-12-29 02:36:43.382391: Epoch 6
+2026-12-29 02:36:43.382579: Current learning rate: 0.00978
+2026-12-29 02:37:10.059821: train_loss -0.2745
+2026-12-29 02:37:10.060096: val_loss -0.3323
+2026-12-29 02:37:10.060179: Pseudo dice [np.float32(0.8797), np.float32(0.445)]
+2026-12-29 02:37:10.060354: Epoch time: 26.68 s
+2026-12-29 02:37:10.060430: Yayy! New best EMA pseudo Dice: 0.46560001373291016
+2026-12-29 02:37:11.214390: 
+2026-12-29 02:37:11.214728: Epoch 7
+2026-12-29 02:37:11.214858: Current learning rate: 0.00975
+2026-12-29 02:37:37.929321: train_loss -0.3362
+2026-12-29 02:37:37.929607: val_loss -0.3043
+2026-12-29 02:37:37.929693: Pseudo dice [np.float32(0.8749), np.float32(0.3456)]
+2026-12-29 02:37:37.929779: Epoch time: 26.72 s
+2026-12-29 02:37:37.929899: Yayy! New best EMA pseudo Dice: 0.48010000586509705
+2026-12-29 02:37:39.086373: 
+2026-12-29 02:37:39.086939: Epoch 8
+2026-12-29 02:37:39.087082: Current learning rate: 0.00971
+2026-12-29 02:38:05.762652: train_loss -0.313
+2026-12-29 02:38:05.762917: val_loss -0.3498
+2026-12-29 02:38:05.763007: Pseudo dice [np.float32(0.8947), np.float32(0.416)]
+2026-12-29 02:38:05.763095: Epoch time: 26.68 s
+2026-12-29 02:38:05.763202: Yayy! New best EMA pseudo Dice: 0.4975999891757965
+2026-12-29 02:38:06.935127: 
+2026-12-29 02:38:06.935523: Epoch 9
+2026-12-29 02:38:06.935662: Current learning rate: 0.00968
+2026-12-29 02:38:33.681529: train_loss -0.3311
+2026-12-29 02:38:33.681803: val_loss -0.3579
+2026-12-29 02:38:33.681886: Pseudo dice [np.float32(0.8826), np.float32(0.5077)]
+2026-12-29 02:38:33.681974: Epoch time: 26.75 s
+2026-12-29 02:38:33.682050: Yayy! New best EMA pseudo Dice: 0.5174000263214111
+2026-12-29 02:38:34.811012: 
+2026-12-29 02:38:34.811474: Epoch 10
+2026-12-29 02:38:34.811627: Current learning rate: 0.00964
+2026-12-29 02:39:01.494578: train_loss -0.3327
+2026-12-29 02:39:01.495131: val_loss -0.3486
+2026-12-29 02:39:01.495222: Pseudo dice [np.float32(0.8911), np.float32(0.4496)]
+2026-12-29 02:39:01.495310: Epoch time: 26.68 s
+2026-12-29 02:39:01.495376: Yayy! New best EMA pseudo Dice: 0.5327000021934509
+2026-12-29 02:39:03.048155: 
+2026-12-29 02:39:03.048457: Epoch 11
+2026-12-29 02:39:03.048606: Current learning rate: 0.0096
+2026-12-29 02:39:31.014894: train_loss -0.3588
+2026-12-29 02:39:31.015240: val_loss -0.3845
+2026-12-29 02:39:31.015332: Pseudo dice [np.float32(0.8949), np.float32(0.4274)]
+2026-12-29 02:39:31.015455: Epoch time: 27.97 s
+2026-12-29 02:39:31.015563: Yayy! New best EMA pseudo Dice: 0.5454999804496765
+2026-12-29 02:39:32.238989: 
+2026-12-29 02:39:32.239336: Epoch 12
+2026-12-29 02:39:32.239526: Current learning rate: 0.00957
+2026-12-29 02:39:59.120287: train_loss -0.3748
+2026-12-29 02:39:59.120713: val_loss -0.3879
+2026-12-29 02:39:59.120803: Pseudo dice [np.float32(0.8822), np.float32(0.5214)]
+2026-12-29 02:39:59.120891: Epoch time: 26.88 s
+2026-12-29 02:39:59.120959: Yayy! New best EMA pseudo Dice: 0.5611000061035156
+2026-12-29 02:40:00.282439: 
+2026-12-29 02:40:00.282917: Epoch 13
+2026-12-29 02:40:00.283107: Current learning rate: 0.00953
+2026-12-29 02:40:29.913684: train_loss -0.3462
+2026-12-29 02:40:29.913961: val_loss -0.3488
+2026-12-29 02:40:29.914057: Pseudo dice [np.float32(0.8814), np.float32(0.4694)]
+2026-12-29 02:40:29.914152: Epoch time: 29.63 s
+2026-12-29 02:40:29.914220: Yayy! New best EMA pseudo Dice: 0.5726000070571899
+2026-12-29 02:40:31.098576: 
+2026-12-29 02:40:31.098858: Epoch 14
+2026-12-29 02:40:31.098988: Current learning rate: 0.00949
+2026-12-29 02:40:57.918472: train_loss -0.3732
+2026-12-29 02:40:57.918724: val_loss -0.2615
+2026-12-29 02:40:57.918808: Pseudo dice [np.float32(0.841), np.float32(0.3205)]
+2026-12-29 02:40:57.918897: Epoch time: 26.82 s
+2026-12-29 02:40:57.918967: Yayy! New best EMA pseudo Dice: 0.5734000205993652
+2026-12-29 02:40:59.112317: 
+2026-12-29 02:40:59.112777: Epoch 15
+2026-12-29 02:40:59.112922: Current learning rate: 0.00946
+2026-12-29 02:41:25.938535: train_loss -0.3445
+2026-12-29 02:41:25.938856: val_loss -0.4481
+2026-12-29 02:41:25.938945: Pseudo dice [np.float32(0.9099), np.float32(0.4919)]
+2026-12-29 02:41:25.939046: Epoch time: 26.83 s
+2026-12-29 02:41:25.939117: Yayy! New best EMA pseudo Dice: 0.5860999822616577
+2026-12-29 02:41:27.231610: 
+2026-12-29 02:41:27.232118: Epoch 16
+2026-12-29 02:41:27.232403: Current learning rate: 0.00942
+2026-12-29 02:41:54.068659: train_loss -0.3683
+2026-12-29 02:41:54.068933: val_loss -0.4411
+2026-12-29 02:41:54.069029: Pseudo dice [np.float32(0.8984), np.float32(0.5887)]
+2026-12-29 02:41:54.069119: Epoch time: 26.84 s
+2026-12-29 02:41:54.069186: Yayy! New best EMA pseudo Dice: 0.6018999814987183
+2026-12-29 02:41:55.291391: 
+2026-12-29 02:41:55.291745: Epoch 17
+2026-12-29 02:41:55.291876: Current learning rate: 0.00939
+2026-12-29 02:42:22.123078: train_loss -0.434
+2026-12-29 02:42:22.123357: val_loss -0.428
+2026-12-29 02:42:22.123445: Pseudo dice [np.float32(0.8995), np.float32(0.6256)]
+2026-12-29 02:42:22.123556: Epoch time: 26.83 s
+2026-12-29 02:42:22.123631: Yayy! New best EMA pseudo Dice: 0.617900013923645
+2026-12-29 02:42:23.345383: 
+2026-12-29 02:42:23.345825: Epoch 18
+2026-12-29 02:42:23.345955: Current learning rate: 0.00935
+2026-12-29 02:42:50.197320: train_loss -0.4483
+2026-12-29 02:42:50.197607: val_loss -0.5115
+2026-12-29 02:42:50.197771: Pseudo dice [np.float32(0.9386), np.float32(0.5711)]
+2026-12-29 02:42:50.197867: Epoch time: 26.85 s
+2026-12-29 02:42:50.197934: Yayy! New best EMA pseudo Dice: 0.631600022315979
+2026-12-29 02:42:51.400907: 
+2026-12-29 02:42:51.401120: Epoch 19
+2026-12-29 02:42:51.401243: Current learning rate: 0.00931
+2026-12-29 02:43:18.224341: train_loss -0.398
+2026-12-29 02:43:18.224637: val_loss -0.3417
+2026-12-29 02:43:18.224734: Pseudo dice [np.float32(0.8819), np.float32(0.5509)]
+2026-12-29 02:43:18.224832: Epoch time: 26.82 s
+2026-12-29 02:43:18.224910: Yayy! New best EMA pseudo Dice: 0.6401000022888184
+2026-12-29 02:43:19.512135: 
+2026-12-29 02:43:19.512589: Epoch 20
+2026-12-29 02:43:19.512737: Current learning rate: 0.00928
+2026-12-29 02:43:46.489569: train_loss -0.3728
+2026-12-29 02:43:46.489805: val_loss -0.4001
+2026-12-29 02:43:46.489887: Pseudo dice [np.float32(0.8841), np.float32(0.5276)]
+2026-12-29 02:43:46.489973: Epoch time: 26.98 s
+2026-12-29 02:43:46.490124: Yayy! New best EMA pseudo Dice: 0.6467000246047974
+2026-12-29 02:43:47.716709: 
+2026-12-29 02:43:47.717191: Epoch 21
+2026-12-29 02:43:47.717334: Current learning rate: 0.00924
+2026-12-29 02:44:14.619531: train_loss -0.3681
+2026-12-29 02:44:14.619888: val_loss -0.3881
+2026-12-29 02:44:14.619976: Pseudo dice [np.float32(0.8862), np.float32(0.3984)]
+2026-12-29 02:44:14.620085: Epoch time: 26.9 s
+2026-12-29 02:44:15.599688: 
+2026-12-29 02:44:15.599888: Epoch 22
+2026-12-29 02:44:15.600013: Current learning rate: 0.0092
+2026-12-29 02:44:42.476990: train_loss -0.4004
+2026-12-29 02:44:42.477242: val_loss -0.4599
+2026-12-29 02:44:42.477326: Pseudo dice [np.float32(0.9295), np.float32(0.4942)]
+2026-12-29 02:44:42.477413: Epoch time: 26.88 s
+2026-12-29 02:44:42.477479: Yayy! New best EMA pseudo Dice: 0.6528000235557556
+2026-12-29 02:44:43.697284: 
+2026-12-29 02:44:43.697601: Epoch 23
+2026-12-29 02:44:43.697734: Current learning rate: 0.00917
+2026-12-29 02:45:10.573821: train_loss -0.4282
+2026-12-29 02:45:10.574089: val_loss -0.4189
+2026-12-29 02:45:10.574172: Pseudo dice [np.float32(0.8968), np.float32(0.4523)]
+2026-12-29 02:45:10.574258: Epoch time: 26.88 s
+2026-12-29 02:45:10.574325: Yayy! New best EMA pseudo Dice: 0.6549999713897705
+2026-12-29 02:45:11.767079: 
+2026-12-29 02:45:11.767495: Epoch 24
+2026-12-29 02:45:11.767645: Current learning rate: 0.00913
+2026-12-29 02:45:38.592620: train_loss -0.4477
+2026-12-29 02:45:38.592916: val_loss -0.4173
+2026-12-29 02:45:38.593000: Pseudo dice [np.float32(0.9123), np.float32(0.5367)]
+2026-12-29 02:45:38.593097: Epoch time: 26.83 s
+2026-12-29 02:45:38.593165: Yayy! New best EMA pseudo Dice: 0.661899983882904
+2026-12-29 02:45:39.769226: 
+2026-12-29 02:45:39.769485: Epoch 25
+2026-12-29 02:45:39.769906: Current learning rate: 0.0091
+2026-12-29 02:46:06.625873: train_loss -0.4463
+2026-12-29 02:46:06.626138: val_loss -0.4442
+2026-12-29 02:46:06.626220: Pseudo dice [np.float32(0.906), np.float32(0.569)]
+2026-12-29 02:46:06.626308: Epoch time: 26.86 s
+2026-12-29 02:46:06.626375: Yayy! New best EMA pseudo Dice: 0.6694999933242798
+2026-12-29 02:46:07.817586: 
+2026-12-29 02:46:07.817780: Epoch 26
+2026-12-29 02:46:07.817976: Current learning rate: 0.00906
+2026-12-29 02:46:34.605901: train_loss -0.4136
+2026-12-29 02:46:34.606189: val_loss -0.4557
+2026-12-29 02:46:34.606273: Pseudo dice [np.float32(0.9143), np.float32(0.5669)]
+2026-12-29 02:46:34.606362: Epoch time: 26.79 s
+2026-12-29 02:46:34.606429: Yayy! New best EMA pseudo Dice: 0.6765999794006348
+2026-12-29 02:46:36.384915: 
+2026-12-29 02:46:36.385108: Epoch 27
+2026-12-29 02:46:36.385234: Current learning rate: 0.00902
+2026-12-29 02:47:03.315969: train_loss -0.4556
+2026-12-29 02:47:03.316263: val_loss -0.4958
+2026-12-29 02:47:03.316347: Pseudo dice [np.float32(0.9316), np.float32(0.484)]
+2026-12-29 02:47:03.316538: Epoch time: 26.93 s
+2026-12-29 02:47:03.316662: Yayy! New best EMA pseudo Dice: 0.6797000169754028
+2026-12-29 02:47:04.521760: 
+2026-12-29 02:47:04.522129: Epoch 28
+2026-12-29 02:47:04.522266: Current learning rate: 0.00899
+2026-12-29 02:47:31.407813: train_loss -0.4402
+2026-12-29 02:47:31.408090: val_loss -0.4312
+2026-12-29 02:47:31.408175: Pseudo dice [np.float32(0.9178), np.float32(0.5227)]
+2026-12-29 02:47:31.408266: Epoch time: 26.89 s
+2026-12-29 02:47:31.408335: Yayy! New best EMA pseudo Dice: 0.6837999820709229
+2026-12-29 02:47:32.645644: 
+2026-12-29 02:47:32.645913: Epoch 29
+2026-12-29 02:47:32.646054: Current learning rate: 0.00895
+2026-12-29 02:47:59.519730: train_loss -0.4451
+2026-12-29 02:47:59.520003: val_loss -0.4874
+2026-12-29 02:47:59.520097: Pseudo dice [np.float32(0.9217), np.float32(0.509)]
+2026-12-29 02:47:59.520186: Epoch time: 26.88 s
+2026-12-29 02:47:59.520253: Yayy! New best EMA pseudo Dice: 0.6869000196456909
+2026-12-29 02:48:00.689113: 
+2026-12-29 02:48:00.689357: Epoch 30
+2026-12-29 02:48:00.689550: Current learning rate: 0.00891
+2026-12-29 02:48:27.546840: train_loss -0.4865
+2026-12-29 02:48:27.547238: val_loss -0.4793
+2026-12-29 02:48:27.547321: Pseudo dice [np.float32(0.9037), np.float32(0.5667)]
+2026-12-29 02:48:27.547410: Epoch time: 26.86 s
+2026-12-29 02:48:27.547494: Yayy! New best EMA pseudo Dice: 0.6917999982833862
+2026-12-29 02:48:28.792557: 
+2026-12-29 02:48:28.792760: Epoch 31
+2026-12-29 02:48:28.792958: Current learning rate: 0.00888
+2026-12-29 02:48:55.663779: train_loss -0.4421
+2026-12-29 02:48:55.664037: val_loss -0.3978
+2026-12-29 02:48:55.664132: Pseudo dice [np.float32(0.8969), np.float32(0.555)]
+2026-12-29 02:48:55.664218: Epoch time: 26.87 s
+2026-12-29 02:48:55.664285: Yayy! New best EMA pseudo Dice: 0.6952000260353088
+2026-12-29 02:48:56.863398: 
+2026-12-29 02:48:56.863751: Epoch 32
+2026-12-29 02:48:56.863882: Current learning rate: 0.00884
+2026-12-29 02:49:23.742547: train_loss -0.4305
+2026-12-29 02:49:23.742808: val_loss -0.4902
+2026-12-29 02:49:23.742893: Pseudo dice [np.float32(0.9197), np.float32(0.4889)]
+2026-12-29 02:49:23.742980: Epoch time: 26.88 s
+2026-12-29 02:49:23.743098: Yayy! New best EMA pseudo Dice: 0.6960999965667725
+2026-12-29 02:49:24.955257: 
+2026-12-29 02:49:24.955818: Epoch 33
+2026-12-29 02:49:24.955950: Current learning rate: 0.0088
+2026-12-29 02:49:51.787133: train_loss -0.4905
+2026-12-29 02:49:51.787423: val_loss -0.4828
+2026-12-29 02:49:51.787522: Pseudo dice [np.float32(0.9298), np.float32(0.5233)]
+2026-12-29 02:49:51.787637: Epoch time: 26.83 s
+2026-12-29 02:49:51.787801: Yayy! New best EMA pseudo Dice: 0.6991000175476074
+2026-12-29 02:49:52.984005: 
+2026-12-29 02:49:52.984474: Epoch 34
+2026-12-29 02:49:52.984624: Current learning rate: 0.00877
+2026-12-29 02:50:19.832772: train_loss -0.4644
+2026-12-29 02:50:19.833114: val_loss -0.4841
+2026-12-29 02:50:19.833255: Pseudo dice [np.float32(0.9113), np.float32(0.5989)]
+2026-12-29 02:50:19.833373: Epoch time: 26.85 s
+2026-12-29 02:50:19.833529: Yayy! New best EMA pseudo Dice: 0.7046999931335449
+2026-12-29 02:50:21.038901: 
+2026-12-29 02:50:21.039174: Epoch 35
+2026-12-29 02:50:21.039455: Current learning rate: 0.00873
+2026-12-29 02:50:47.939468: train_loss -0.5225
+2026-12-29 02:50:47.939840: val_loss -0.4685
+2026-12-29 02:50:47.939931: Pseudo dice [np.float32(0.9391), np.float32(0.5621)]
+2026-12-29 02:50:47.940023: Epoch time: 26.9 s
+2026-12-29 02:50:47.940095: Yayy! New best EMA pseudo Dice: 0.7092999815940857
+2026-12-29 02:50:49.156559: 
+2026-12-29 02:50:49.156949: Epoch 36
+2026-12-29 02:50:49.157081: Current learning rate: 0.00869
+2026-12-29 02:51:16.026261: train_loss -0.512
+2026-12-29 02:51:16.026551: val_loss -0.408
+2026-12-29 02:51:16.026641: Pseudo dice [np.float32(0.8902), np.float32(0.571)]
+2026-12-29 02:51:16.026727: Epoch time: 26.87 s
+2026-12-29 02:51:16.026794: Yayy! New best EMA pseudo Dice: 0.7113999724388123
+2026-12-29 02:51:17.235940: 
+2026-12-29 02:51:17.236328: Epoch 37
+2026-12-29 02:51:17.236541: Current learning rate: 0.00866
+2026-12-29 02:51:44.057042: train_loss -0.499
+2026-12-29 02:51:44.057312: val_loss -0.5172
+2026-12-29 02:51:44.057397: Pseudo dice [np.float32(0.9315), np.float32(0.656)]
+2026-12-29 02:51:44.057486: Epoch time: 26.82 s
+2026-12-29 02:51:44.057582: Yayy! New best EMA pseudo Dice: 0.7196999788284302
+2026-12-29 02:51:45.278868: 
+2026-12-29 02:51:45.279190: Epoch 38
+2026-12-29 02:51:45.279331: Current learning rate: 0.00862
+2026-12-29 02:52:12.179094: train_loss -0.4709
+2026-12-29 02:52:12.179422: val_loss -0.5077
+2026-12-29 02:52:12.179533: Pseudo dice [np.float32(0.9257), np.float32(0.6351)]
+2026-12-29 02:52:12.179698: Epoch time: 26.9 s
+2026-12-29 02:52:12.179773: Yayy! New best EMA pseudo Dice: 0.7257999777793884
+2026-12-29 02:52:13.368416: 
+2026-12-29 02:52:13.368802: Epoch 39
+2026-12-29 02:52:13.368936: Current learning rate: 0.00858
+2026-12-29 02:52:40.202876: train_loss -0.4638
+2026-12-29 02:52:40.203251: val_loss -0.497
+2026-12-29 02:52:40.203336: Pseudo dice [np.float32(0.9241), np.float32(0.5926)]
+2026-12-29 02:52:40.203428: Epoch time: 26.84 s
+2026-12-29 02:52:40.203526: Yayy! New best EMA pseudo Dice: 0.7289999723434448
+2026-12-29 02:52:41.418153: 
+2026-12-29 02:52:41.418654: Epoch 40
+2026-12-29 02:52:41.418827: Current learning rate: 0.00855
+2026-12-29 02:53:08.421255: train_loss -0.4759
+2026-12-29 02:53:08.421493: val_loss -0.39
+2026-12-29 02:53:08.421636: Pseudo dice [np.float32(0.8859), np.float32(0.5556)]
+2026-12-29 02:53:08.421765: Epoch time: 27.0 s
+2026-12-29 02:53:09.927778: 
+2026-12-29 02:53:09.928079: Epoch 41
+2026-12-29 02:53:09.928209: Current learning rate: 0.00851
+2026-12-29 02:53:36.901073: train_loss -0.4853
+2026-12-29 02:53:36.901522: val_loss -0.4541
+2026-12-29 02:53:36.901620: Pseudo dice [np.float32(0.9081), np.float32(0.5063)]
+2026-12-29 02:53:36.901727: Epoch time: 26.97 s
+2026-12-29 02:53:37.879867: 
+2026-12-29 02:53:37.880050: Epoch 42
+2026-12-29 02:53:37.880174: Current learning rate: 0.00847
+2026-12-29 02:54:04.698258: train_loss -0.4886
+2026-12-29 02:54:04.698536: val_loss -0.4911
+2026-12-29 02:54:04.698630: Pseudo dice [np.float32(0.9189), np.float32(0.6069)]
+2026-12-29 02:54:04.698728: Epoch time: 26.82 s
+2026-12-29 02:54:04.698798: Yayy! New best EMA pseudo Dice: 0.7297999858856201
+2026-12-29 02:54:05.886526: 
+2026-12-29 02:54:05.886897: Epoch 43
+2026-12-29 02:54:05.887026: Current learning rate: 0.00844
+2026-12-29 02:54:32.794819: train_loss -0.4962
+2026-12-29 02:54:32.795079: val_loss -0.4152
+2026-12-29 02:54:32.795162: Pseudo dice [np.float32(0.8927), np.float32(0.6054)]
+2026-12-29 02:54:32.795252: Epoch time: 26.91 s
+2026-12-29 02:54:32.795318: Yayy! New best EMA pseudo Dice: 0.7317000031471252
+2026-12-29 02:54:34.009330: 
+2026-12-29 02:54:34.009587: Epoch 44
+2026-12-29 02:54:34.009716: Current learning rate: 0.0084
+2026-12-29 02:55:00.836284: train_loss -0.4917
+2026-12-29 02:55:00.836608: val_loss -0.4506
+2026-12-29 02:55:00.836704: Pseudo dice [np.float32(0.9195), np.float32(0.5786)]
+2026-12-29 02:55:00.836803: Epoch time: 26.83 s
+2026-12-29 02:55:00.836896: Yayy! New best EMA pseudo Dice: 0.7333999872207642
+2026-12-29 02:55:02.055079: 
+2026-12-29 02:55:02.055496: Epoch 45
+2026-12-29 02:55:02.055681: Current learning rate: 0.00836
+2026-12-29 02:55:28.895574: train_loss -0.4915
+2026-12-29 02:55:28.895836: val_loss -0.5386
+2026-12-29 02:55:28.895920: Pseudo dice [np.float32(0.9037), np.float32(0.6832)]
+2026-12-29 02:55:28.896008: Epoch time: 26.84 s
+2026-12-29 02:55:28.896164: Yayy! New best EMA pseudo Dice: 0.7394000291824341
+2026-12-29 02:55:30.066311: 
+2026-12-29 02:55:30.066536: Epoch 46
+2026-12-29 02:55:30.066674: Current learning rate: 0.00833
+2026-12-29 02:55:56.875215: train_loss -0.4971
+2026-12-29 02:55:56.875447: val_loss -0.538
+2026-12-29 02:55:56.875551: Pseudo dice [np.float32(0.9321), np.float32(0.4975)]
+2026-12-29 02:55:56.875646: Epoch time: 26.81 s
+2026-12-29 02:55:57.848227: 
+2026-12-29 02:55:57.848631: Epoch 47
+2026-12-29 02:55:57.848760: Current learning rate: 0.00829
+2026-12-29 02:56:24.698443: train_loss -0.5401
+2026-12-29 02:56:24.698708: val_loss -0.4887
+2026-12-29 02:56:24.698809: Pseudo dice [np.float32(0.9184), np.float32(0.6343)]
+2026-12-29 02:56:24.698992: Epoch time: 26.85 s
+2026-12-29 02:56:24.699117: Yayy! New best EMA pseudo Dice: 0.7408999800682068
+2026-12-29 02:56:25.920560: 
+2026-12-29 02:56:25.920923: Epoch 48
+2026-12-29 02:56:25.921077: Current learning rate: 0.00825
+2026-12-29 02:56:52.714644: train_loss -0.4945
+2026-12-29 02:56:52.714940: val_loss -0.5056
+2026-12-29 02:56:52.715024: Pseudo dice [np.float32(0.9241), np.float32(0.5553)]
+2026-12-29 02:56:52.715109: Epoch time: 26.8 s
+2026-12-29 02:56:53.691383: 
+2026-12-29 02:56:53.691617: Epoch 49
+2026-12-29 02:56:53.691744: Current learning rate: 0.00822
+2026-12-29 02:57:20.422759: train_loss -0.508
+2026-12-29 02:57:20.423007: val_loss -0.4859
+2026-12-29 02:57:20.423092: Pseudo dice [np.float32(0.9303), np.float32(0.4458)]
+2026-12-29 02:57:20.423179: Epoch time: 26.73 s
+2026-12-29 02:57:21.561421: 
+2026-12-29 02:57:21.561873: Epoch 50
+2026-12-29 02:57:21.562047: Current learning rate: 0.00818
+2026-12-29 02:57:48.464319: train_loss -0.4977
+2026-12-29 02:57:48.464675: val_loss -0.4809
+2026-12-29 02:57:48.464767: Pseudo dice [np.float32(0.9221), np.float32(0.5541)]
+2026-12-29 02:57:48.464881: Epoch time: 26.9 s
+2026-12-29 02:57:49.481257: 
+2026-12-29 02:57:49.481438: Epoch 51
+2026-12-29 02:57:49.481585: Current learning rate: 0.00814
+2026-12-29 02:58:16.368381: train_loss -0.5228
+2026-12-29 02:58:16.368665: val_loss -0.462
+2026-12-29 02:58:16.368749: Pseudo dice [np.float32(0.8996), np.float32(0.6126)]
+2026-12-29 02:58:16.368846: Epoch time: 26.89 s
+2026-12-29 02:58:17.341700: 
+2026-12-29 02:58:17.341895: Epoch 52
+2026-12-29 02:58:17.342017: Current learning rate: 0.00811
+2026-12-29 02:58:44.180208: train_loss -0.5091
+2026-12-29 02:58:44.180554: val_loss -0.4604
+2026-12-29 02:58:44.180646: Pseudo dice [np.float32(0.92), np.float32(0.5545)]
+2026-12-29 02:58:44.180734: Epoch time: 26.84 s
+2026-12-29 02:58:45.154679: 
+2026-12-29 02:58:45.155014: Epoch 53
+2026-12-29 02:58:45.155150: Current learning rate: 0.00807
+2026-12-29 02:59:12.055193: train_loss -0.4928
+2026-12-29 02:59:12.055547: val_loss -0.482
+2026-12-29 02:59:12.055639: Pseudo dice [np.float32(0.909), np.float32(0.4549)]
+2026-12-29 02:59:12.055731: Epoch time: 26.9 s
+2026-12-29 02:59:13.036783: 
+2026-12-29 02:59:13.037003: Epoch 54
+2026-12-29 02:59:13.037132: Current learning rate: 0.00803
+2026-12-29 02:59:39.852254: train_loss -0.5051
+2026-12-29 02:59:39.852562: val_loss -0.4772
+2026-12-29 02:59:39.852650: Pseudo dice [np.float32(0.9169), np.float32(0.6747)]
+2026-12-29 02:59:39.852779: Epoch time: 26.82 s
+2026-12-29 02:59:40.857720: 
+2026-12-29 02:59:40.858104: Epoch 55
+2026-12-29 02:59:40.858252: Current learning rate: 0.008
+2026-12-29 03:00:07.715192: train_loss -0.53
+2026-12-29 03:00:07.715539: val_loss -0.4227
+2026-12-29 03:00:07.715644: Pseudo dice [np.float32(0.9075), np.float32(0.5552)]
+2026-12-29 03:00:07.715733: Epoch time: 26.86 s
+2026-12-29 03:00:08.690636: 
+2026-12-29 03:00:08.690844: Epoch 56
+2026-12-29 03:00:08.690976: Current learning rate: 0.00796
+2026-12-29 03:00:35.522968: train_loss -0.5283
+2026-12-29 03:00:35.523334: val_loss -0.5285
+2026-12-29 03:00:35.523423: Pseudo dice [np.float32(0.9277), np.float32(0.5817)]
+2026-12-29 03:00:35.523538: Epoch time: 26.83 s
+2026-12-29 03:00:36.521779: 
+2026-12-29 03:00:36.522153: Epoch 57
+2026-12-29 03:00:36.522289: Current learning rate: 0.00792
+2026-12-29 03:01:03.357282: train_loss -0.5448
+2026-12-29 03:01:03.357564: val_loss -0.5381
+2026-12-29 03:01:03.357661: Pseudo dice [np.float32(0.943), np.float32(0.5808)]
+2026-12-29 03:01:03.357748: Epoch time: 26.84 s
+2026-12-29 03:01:03.357825: Yayy! New best EMA pseudo Dice: 0.7416999936103821
+2026-12-29 03:01:05.079433: 
+2026-12-29 03:01:05.079736: Epoch 58
+2026-12-29 03:01:05.079881: Current learning rate: 0.00789
+2026-12-29 03:01:31.956969: train_loss -0.5418
+2026-12-29 03:01:31.957279: val_loss -0.507
+2026-12-29 03:01:31.957364: Pseudo dice [np.float32(0.9137), np.float32(0.6411)]
+2026-12-29 03:01:31.957450: Epoch time: 26.88 s
+2026-12-29 03:01:31.957533: Yayy! New best EMA pseudo Dice: 0.7452999949455261
+2026-12-29 03:01:33.219107: 
+2026-12-29 03:01:33.219437: Epoch 59
+2026-12-29 03:01:33.219583: Current learning rate: 0.00785
+2026-12-29 03:02:00.029750: train_loss -0.5639
+2026-12-29 03:02:00.030064: val_loss -0.5534
+2026-12-29 03:02:00.030150: Pseudo dice [np.float32(0.9347), np.float32(0.6982)]
+2026-12-29 03:02:00.030242: Epoch time: 26.81 s
+2026-12-29 03:02:00.030312: Yayy! New best EMA pseudo Dice: 0.7523999810218811
+2026-12-29 03:02:01.236402: 
+2026-12-29 03:02:01.236655: Epoch 60
+2026-12-29 03:02:01.236785: Current learning rate: 0.00781
+2026-12-29 03:02:28.111721: train_loss -0.5548
+2026-12-29 03:02:28.111993: val_loss -0.5275
+2026-12-29 03:02:28.112090: Pseudo dice [np.float32(0.9172), np.float32(0.6578)]
+2026-12-29 03:02:28.112189: Epoch time: 26.88 s
+2026-12-29 03:02:28.112267: Yayy! New best EMA pseudo Dice: 0.7559000253677368
+2026-12-29 03:02:29.427372: 
+2026-12-29 03:02:29.427884: Epoch 61
+2026-12-29 03:02:29.428054: Current learning rate: 0.00777
+2026-12-29 03:02:56.430449: train_loss -0.5294
+2026-12-29 03:02:56.430732: val_loss -0.5073
+2026-12-29 03:02:56.430878: Pseudo dice [np.float32(0.9125), np.float32(0.6715)]
+2026-12-29 03:02:56.430972: Epoch time: 27.0 s
+2026-12-29 03:02:56.431040: Yayy! New best EMA pseudo Dice: 0.7595000267028809
+2026-12-29 03:02:57.600942: 
+2026-12-29 03:02:57.601158: Epoch 62
+2026-12-29 03:02:57.601283: Current learning rate: 0.00774
+2026-12-29 03:03:24.476763: train_loss -0.5349
+2026-12-29 03:03:24.477051: val_loss -0.4332
+2026-12-29 03:03:24.477138: Pseudo dice [np.float32(0.8977), np.float32(0.6561)]
+2026-12-29 03:03:24.477228: Epoch time: 26.88 s
+2026-12-29 03:03:24.477295: Yayy! New best EMA pseudo Dice: 0.7613000273704529
+2026-12-29 03:03:25.716167: 
+2026-12-29 03:03:25.716474: Epoch 63
+2026-12-29 03:03:25.716654: Current learning rate: 0.0077
+2026-12-29 03:03:52.560737: train_loss -0.5453
+2026-12-29 03:03:52.561033: val_loss -0.5827
+2026-12-29 03:03:52.561120: Pseudo dice [np.float32(0.9476), np.float32(0.6443)]
+2026-12-29 03:03:52.561207: Epoch time: 26.85 s
+2026-12-29 03:03:52.561271: Yayy! New best EMA pseudo Dice: 0.7646999955177307
+2026-12-29 03:03:53.763407: 
+2026-12-29 03:03:53.763685: Epoch 64
+2026-12-29 03:03:53.763824: Current learning rate: 0.00766
+2026-12-29 03:04:20.685570: train_loss -0.5495
+2026-12-29 03:04:20.685849: val_loss -0.5796
+2026-12-29 03:04:20.685934: Pseudo dice [np.float32(0.9416), np.float32(0.6823)]
+2026-12-29 03:04:20.686024: Epoch time: 26.92 s
+2026-12-29 03:04:20.686090: Yayy! New best EMA pseudo Dice: 0.7695000171661377
+2026-12-29 03:04:21.863916: 
+2026-12-29 03:04:21.864183: Epoch 65
+2026-12-29 03:04:21.864307: Current learning rate: 0.00763
+2026-12-29 03:04:48.741562: train_loss -0.5548
+2026-12-29 03:04:48.741875: val_loss -0.5383
+2026-12-29 03:04:48.741964: Pseudo dice [np.float32(0.9324), np.float32(0.4773)]
+2026-12-29 03:04:48.742052: Epoch time: 26.88 s
+2026-12-29 03:04:49.724202: 
+2026-12-29 03:04:49.724533: Epoch 66
+2026-12-29 03:04:49.724682: Current learning rate: 0.00759
+2026-12-29 03:05:16.567585: train_loss -0.5358
+2026-12-29 03:05:16.567842: val_loss -0.4851
+2026-12-29 03:05:16.567928: Pseudo dice [np.float32(0.9133), np.float32(0.4762)]
+2026-12-29 03:05:16.568017: Epoch time: 26.84 s
+2026-12-29 03:05:17.563669: 
+2026-12-29 03:05:17.563877: Epoch 67
+2026-12-29 03:05:17.564004: Current learning rate: 0.00755
+2026-12-29 03:05:44.290182: train_loss -0.5541
+2026-12-29 03:05:44.290478: val_loss -0.5229
+2026-12-29 03:05:44.290586: Pseudo dice [np.float32(0.9224), np.float32(0.5415)]
+2026-12-29 03:05:44.290679: Epoch time: 26.73 s
+2026-12-29 03:05:45.284093: 
+2026-12-29 03:05:45.284489: Epoch 68
+2026-12-29 03:05:45.284647: Current learning rate: 0.00751
+2026-12-29 03:06:12.089693: train_loss -0.5484
+2026-12-29 03:06:12.089993: val_loss -0.5489
+2026-12-29 03:06:12.090080: Pseudo dice [np.float32(0.946), np.float32(0.6479)]
+2026-12-29 03:06:12.090166: Epoch time: 26.81 s
+2026-12-29 03:06:13.084165: 
+2026-12-29 03:06:13.084456: Epoch 69
+2026-12-29 03:06:13.084601: Current learning rate: 0.00748
+2026-12-29 03:06:39.938567: train_loss -0.6008
+2026-12-29 03:06:39.939113: val_loss -0.5651
+2026-12-29 03:06:39.939204: Pseudo dice [np.float32(0.936), np.float32(0.6035)]
+2026-12-29 03:06:39.939297: Epoch time: 26.86 s
+2026-12-29 03:06:40.931263: 
+2026-12-29 03:06:40.931476: Epoch 70
+2026-12-29 03:06:40.931623: Current learning rate: 0.00744
+2026-12-29 03:07:07.685328: train_loss -0.547
+2026-12-29 03:07:07.685686: val_loss -0.5017
+2026-12-29 03:07:07.685775: Pseudo dice [np.float32(0.912), np.float32(0.7067)]
+2026-12-29 03:07:07.685878: Epoch time: 26.76 s
+2026-12-29 03:07:08.676681: 
+2026-12-29 03:07:08.677094: Epoch 71
+2026-12-29 03:07:08.677231: Current learning rate: 0.0074
+2026-12-29 03:07:35.552221: train_loss -0.5502
+2026-12-29 03:07:35.552492: val_loss -0.5538
+2026-12-29 03:07:35.552598: Pseudo dice [np.float32(0.926), np.float32(0.606)]
+2026-12-29 03:07:35.552754: Epoch time: 26.88 s
+2026-12-29 03:07:36.556293: 
+2026-12-29 03:07:36.556669: Epoch 72
+2026-12-29 03:07:36.556826: Current learning rate: 0.00737
+2026-12-29 03:08:03.370381: train_loss -0.5526
+2026-12-29 03:08:03.370677: val_loss -0.5577
+2026-12-29 03:08:03.370761: Pseudo dice [np.float32(0.9315), np.float32(0.6706)]
+2026-12-29 03:08:03.370930: Epoch time: 26.82 s
+2026-12-29 03:08:04.870443: 
+2026-12-29 03:08:04.871000: Epoch 73
+2026-12-29 03:08:04.871237: Current learning rate: 0.00733
+2026-12-29 03:08:31.607361: train_loss -0.5482
+2026-12-29 03:08:31.607663: val_loss -0.4489
+2026-12-29 03:08:31.607754: Pseudo dice [np.float32(0.8982), np.float32(0.3571)]
+2026-12-29 03:08:31.607850: Epoch time: 26.74 s
+2026-12-29 03:08:32.613645: 
+2026-12-29 03:08:32.613927: Epoch 74
+2026-12-29 03:08:32.614139: Current learning rate: 0.00729
+2026-12-29 03:08:59.478600: train_loss -0.5557
+2026-12-29 03:08:59.478858: val_loss -0.5203
+2026-12-29 03:08:59.478947: Pseudo dice [np.float32(0.9063), np.float32(0.5994)]
+2026-12-29 03:08:59.479037: Epoch time: 26.87 s
+2026-12-29 03:09:00.540467: 
+2026-12-29 03:09:00.540883: Epoch 75
+2026-12-29 03:09:00.541016: Current learning rate: 0.00725
+2026-12-29 03:09:27.431035: train_loss -0.5541
+2026-12-29 03:09:27.431296: val_loss -0.5854
+2026-12-29 03:09:27.431381: Pseudo dice [np.float32(0.9239), np.float32(0.6438)]
+2026-12-29 03:09:27.431467: Epoch time: 26.89 s
+2026-12-29 03:09:28.428423: 
+2026-12-29 03:09:28.428901: Epoch 76
+2026-12-29 03:09:28.429039: Current learning rate: 0.00722
+2026-12-29 03:09:55.260296: train_loss -0.5618
+2026-12-29 03:09:55.260597: val_loss -0.567
+2026-12-29 03:09:55.260685: Pseudo dice [np.float32(0.9419), np.float32(0.6979)]
+2026-12-29 03:09:55.260774: Epoch time: 26.83 s
+2026-12-29 03:09:56.254840: 
+2026-12-29 03:09:56.255171: Epoch 77
+2026-12-29 03:09:56.255306: Current learning rate: 0.00718
+2026-12-29 03:10:23.108553: train_loss -0.5741
+2026-12-29 03:10:23.108844: val_loss -0.5492
+2026-12-29 03:10:23.108930: Pseudo dice [np.float32(0.9436), np.float32(0.6761)]
+2026-12-29 03:10:23.109018: Epoch time: 26.85 s
+2026-12-29 03:10:24.111483: 
+2026-12-29 03:10:24.111864: Epoch 78
+2026-12-29 03:10:24.111991: Current learning rate: 0.00714
+2026-12-29 03:10:50.945238: train_loss -0.5823
+2026-12-29 03:10:50.945472: val_loss -0.6213
+2026-12-29 03:10:50.945663: Pseudo dice [np.float32(0.9429), np.float32(0.7275)]
+2026-12-29 03:10:50.945757: Epoch time: 26.83 s
+2026-12-29 03:10:50.945834: Yayy! New best EMA pseudo Dice: 0.7746000289916992
+2026-12-29 03:10:52.181244: 
+2026-12-29 03:10:52.181595: Epoch 79
+2026-12-29 03:10:52.181760: Current learning rate: 0.0071
+2026-12-29 03:11:19.026479: train_loss -0.5738
+2026-12-29 03:11:19.026925: val_loss -0.5254
+2026-12-29 03:11:19.027015: Pseudo dice [np.float32(0.9305), np.float32(0.49)]
+2026-12-29 03:11:19.027108: Epoch time: 26.85 s
+2026-12-29 03:11:20.039252: 
+2026-12-29 03:11:20.039617: Epoch 80
+2026-12-29 03:11:20.039748: Current learning rate: 0.00707
+2026-12-29 03:11:46.872047: train_loss -0.5523
+2026-12-29 03:11:46.872296: val_loss -0.5051
+2026-12-29 03:11:46.872436: Pseudo dice [np.float32(0.9112), np.float32(0.669)]
+2026-12-29 03:11:46.872545: Epoch time: 26.83 s
+2026-12-29 03:11:47.874928: 
+2026-12-29 03:11:47.875335: Epoch 81
+2026-12-29 03:11:47.875474: Current learning rate: 0.00703
+2026-12-29 03:12:14.856466: train_loss -0.5255
+2026-12-29 03:12:14.857011: val_loss -0.5429
+2026-12-29 03:12:14.857159: Pseudo dice [np.float32(0.9291), np.float32(0.5211)]
+2026-12-29 03:12:14.857304: Epoch time: 26.98 s
+2026-12-29 03:12:15.916046: 
+2026-12-29 03:12:15.916538: Epoch 82
+2026-12-29 03:12:15.916663: Current learning rate: 0.00699
+2026-12-29 03:12:42.798676: train_loss -0.5667
+2026-12-29 03:12:42.798939: val_loss -0.5335
+2026-12-29 03:12:42.799025: Pseudo dice [np.float32(0.926), np.float32(0.6673)]
+2026-12-29 03:12:42.799114: Epoch time: 26.88 s
+2026-12-29 03:12:43.762084: 
+2026-12-29 03:12:43.762417: Epoch 83
+2026-12-29 03:12:43.762562: Current learning rate: 0.00696
+2026-12-29 03:13:10.507118: train_loss -0.564
+2026-12-29 03:13:10.507588: val_loss -0.5806
+2026-12-29 03:13:10.507695: Pseudo dice [np.float32(0.9524), np.float32(0.7065)]
+2026-12-29 03:13:10.507926: Epoch time: 26.75 s
+2026-12-29 03:13:10.508002: Yayy! New best EMA pseudo Dice: 0.7749999761581421
+2026-12-29 03:13:11.723107: 
+2026-12-29 03:13:11.723702: Epoch 84
+2026-12-29 03:13:11.723950: Current learning rate: 0.00692
+2026-12-29 03:13:38.553743: train_loss -0.5814
+2026-12-29 03:13:38.554018: val_loss -0.6086
+2026-12-29 03:13:38.554100: Pseudo dice [np.float32(0.9348), np.float32(0.6629)]
+2026-12-29 03:13:38.554186: Epoch time: 26.83 s
+2026-12-29 03:13:38.554252: Yayy! New best EMA pseudo Dice: 0.777400016784668
+2026-12-29 03:13:39.739896: 
+2026-12-29 03:13:39.740252: Epoch 85
+2026-12-29 03:13:39.740381: Current learning rate: 0.00688
+2026-12-29 03:14:06.511751: train_loss -0.6031
+2026-12-29 03:14:06.512039: val_loss -0.5801
+2026-12-29 03:14:06.512120: Pseudo dice [np.float32(0.9435), np.float32(0.5356)]
+2026-12-29 03:14:06.512208: Epoch time: 26.77 s
+2026-12-29 03:14:07.476032: 
+2026-12-29 03:14:07.476268: Epoch 86
+2026-12-29 03:14:07.476399: Current learning rate: 0.00684
+2026-12-29 03:14:34.316736: train_loss -0.5625
+2026-12-29 03:14:34.317048: val_loss -0.5368
+2026-12-29 03:14:34.317132: Pseudo dice [np.float32(0.9441), np.float32(0.6944)]
+2026-12-29 03:14:34.317226: Epoch time: 26.84 s
+2026-12-29 03:14:34.317298: Yayy! New best EMA pseudo Dice: 0.7781000137329102
+2026-12-29 03:14:35.482169: 
+2026-12-29 03:14:35.482566: Epoch 87
+2026-12-29 03:14:35.482691: Current learning rate: 0.0068
+2026-12-29 03:15:02.341493: train_loss -0.5579
+2026-12-29 03:15:02.342015: val_loss -0.5921
+2026-12-29 03:15:02.342104: Pseudo dice [np.float32(0.9335), np.float32(0.665)]
+2026-12-29 03:15:02.342191: Epoch time: 26.86 s
+2026-12-29 03:15:02.342257: Yayy! New best EMA pseudo Dice: 0.7803000211715698
+2026-12-29 03:15:03.553349: 
+2026-12-29 03:15:03.553726: Epoch 88
+2026-12-29 03:15:03.553877: Current learning rate: 0.00677
+2026-12-29 03:15:30.339658: train_loss -0.5977
+2026-12-29 03:15:30.339904: val_loss -0.5415
+2026-12-29 03:15:30.339986: Pseudo dice [np.float32(0.9339), np.float32(0.7584)]
+2026-12-29 03:15:30.340092: Epoch time: 26.79 s
+2026-12-29 03:15:30.340161: Yayy! New best EMA pseudo Dice: 0.786899983882904
+2026-12-29 03:15:32.005324: 
+2026-12-29 03:15:32.005574: Epoch 89
+2026-12-29 03:15:32.005702: Current learning rate: 0.00673
+2026-12-29 03:15:58.810642: train_loss -0.6019
+2026-12-29 03:15:58.810995: val_loss -0.5482
+2026-12-29 03:15:58.811080: Pseudo dice [np.float32(0.9501), np.float32(0.5864)]
+2026-12-29 03:15:58.811178: Epoch time: 26.81 s
+2026-12-29 03:15:59.817625: 
+2026-12-29 03:15:59.817969: Epoch 90
+2026-12-29 03:15:59.818259: Current learning rate: 0.00669
+2026-12-29 03:16:27.034452: train_loss -0.5955
+2026-12-29 03:16:27.034701: val_loss -0.6069
+2026-12-29 03:16:27.034785: Pseudo dice [np.float32(0.9409), np.float32(0.7193)]
+2026-12-29 03:16:27.034883: Epoch time: 27.22 s
+2026-12-29 03:16:27.034953: Yayy! New best EMA pseudo Dice: 0.7894999980926514
+2026-12-29 03:16:28.219765: 
+2026-12-29 03:16:28.220085: Epoch 91
+2026-12-29 03:16:28.220216: Current learning rate: 0.00665
+2026-12-29 03:16:55.041631: train_loss -0.6116
+2026-12-29 03:16:55.041904: val_loss -0.5704
+2026-12-29 03:16:55.041987: Pseudo dice [np.float32(0.94), np.float32(0.6053)]
+2026-12-29 03:16:55.042072: Epoch time: 26.82 s
+2026-12-29 03:16:56.033870: 
+2026-12-29 03:16:56.034409: Epoch 92
+2026-12-29 03:16:56.034565: Current learning rate: 0.00662
+2026-12-29 03:17:22.888607: train_loss -0.5652
+2026-12-29 03:17:22.888942: val_loss -0.4935
+2026-12-29 03:17:22.889103: Pseudo dice [np.float32(0.9187), np.float32(0.7137)]
+2026-12-29 03:17:22.889203: Epoch time: 26.86 s
+2026-12-29 03:17:22.889275: Yayy! New best EMA pseudo Dice: 0.7907000184059143
+2026-12-29 03:17:24.113688: 
+2026-12-29 03:17:24.114022: Epoch 93
+2026-12-29 03:17:24.114209: Current learning rate: 0.00658
+2026-12-29 03:17:51.014523: train_loss -0.5947
+2026-12-29 03:17:51.014804: val_loss -0.6304
+2026-12-29 03:17:51.014897: Pseudo dice [np.float32(0.9393), np.float32(0.7274)]
+2026-12-29 03:17:51.015014: Epoch time: 26.9 s
+2026-12-29 03:17:51.015151: Yayy! New best EMA pseudo Dice: 0.7949000000953674
+2026-12-29 03:17:52.265598: 
+2026-12-29 03:17:52.265996: Epoch 94
+2026-12-29 03:17:52.266159: Current learning rate: 0.00654
+2026-12-29 03:18:19.107359: train_loss -0.576
+2026-12-29 03:18:19.107700: val_loss -0.5372
+2026-12-29 03:18:19.107785: Pseudo dice [np.float32(0.9359), np.float32(0.4922)]
+2026-12-29 03:18:19.107881: Epoch time: 26.84 s
+2026-12-29 03:18:20.079468: 
+2026-12-29 03:18:20.079854: Epoch 95
+2026-12-29 03:18:20.079996: Current learning rate: 0.0065
+2026-12-29 03:18:46.894720: train_loss -0.5828
+2026-12-29 03:18:46.894984: val_loss -0.5825
+2026-12-29 03:18:46.895069: Pseudo dice [np.float32(0.9398), np.float32(0.7352)]
+2026-12-29 03:18:46.895159: Epoch time: 26.82 s
+2026-12-29 03:18:47.869107: 
+2026-12-29 03:18:47.869380: Epoch 96
+2026-12-29 03:18:47.869528: Current learning rate: 0.00647
+2026-12-29 03:19:14.759197: train_loss -0.5527
+2026-12-29 03:19:14.759546: val_loss -0.5396
+2026-12-29 03:19:14.759637: Pseudo dice [np.float32(0.9299), np.float32(0.7511)]
+2026-12-29 03:19:14.759724: Epoch time: 26.89 s
+2026-12-29 03:19:14.759792: Yayy! New best EMA pseudo Dice: 0.7968000173568726
+2026-12-29 03:19:15.940307: 
+2026-12-29 03:19:15.940670: Epoch 97
+2026-12-29 03:19:15.940801: Current learning rate: 0.00643
+2026-12-29 03:19:42.692567: train_loss -0.5486
+2026-12-29 03:19:42.692831: val_loss -0.5571
+2026-12-29 03:19:42.692925: Pseudo dice [np.float32(0.9466), np.float32(0.5572)]
+2026-12-29 03:19:42.693012: Epoch time: 26.75 s
+2026-12-29 03:19:43.698804: 
+2026-12-29 03:19:43.699417: Epoch 98
+2026-12-29 03:19:43.699746: Current learning rate: 0.00639
+2026-12-29 03:20:10.519069: train_loss -0.571
+2026-12-29 03:20:10.519315: val_loss -0.5183
+2026-12-29 03:20:10.519398: Pseudo dice [np.float32(0.89), np.float32(0.612)]
+2026-12-29 03:20:10.519485: Epoch time: 26.82 s
+2026-12-29 03:20:11.520111: 
+2026-12-29 03:20:11.520526: Epoch 99
+2026-12-29 03:20:11.520661: Current learning rate: 0.00635
+2026-12-29 03:20:38.405866: train_loss -0.5532
+2026-12-29 03:20:38.406154: val_loss -0.5399
+2026-12-29 03:20:38.406237: Pseudo dice [np.float32(0.918), np.float32(0.6889)]
+2026-12-29 03:20:38.406323: Epoch time: 26.89 s
+2026-12-29 03:20:39.630184: 
+2026-12-29 03:20:39.630378: Epoch 100
+2026-12-29 03:20:39.630560: Current learning rate: 0.00631
+2026-12-29 03:21:06.457960: train_loss -0.6253
+2026-12-29 03:21:06.458327: val_loss -0.5789
+2026-12-29 03:21:06.458413: Pseudo dice [np.float32(0.9327), np.float32(0.6516)]
+2026-12-29 03:21:06.458505: Epoch time: 26.83 s
+2026-12-29 03:21:07.450370: 
+2026-12-29 03:21:07.450670: Epoch 101
+2026-12-29 03:21:07.450801: Current learning rate: 0.00628
+2026-12-29 03:21:34.323636: train_loss -0.6011
+2026-12-29 03:21:34.324210: val_loss -0.5893
+2026-12-29 03:21:34.324311: Pseudo dice [np.float32(0.9439), np.float32(0.7219)]
+2026-12-29 03:21:34.324409: Epoch time: 26.87 s
+2026-12-29 03:21:35.379300: 
+2026-12-29 03:21:35.379537: Epoch 102
+2026-12-29 03:21:35.379668: Current learning rate: 0.00624
+2026-12-29 03:22:02.310246: train_loss -0.5858
+2026-12-29 03:22:02.310537: val_loss -0.6185
+2026-12-29 03:22:02.310628: Pseudo dice [np.float32(0.9524), np.float32(0.8105)]
+2026-12-29 03:22:02.310719: Epoch time: 26.93 s
+2026-12-29 03:22:02.310835: Yayy! New best EMA pseudo Dice: 0.8029999732971191
+2026-12-29 03:22:03.514194: 
+2026-12-29 03:22:03.514392: Epoch 103
+2026-12-29 03:22:03.514634: Current learning rate: 0.0062
+2026-12-29 03:22:30.404913: train_loss -0.6064
+2026-12-29 03:22:30.405198: val_loss -0.534
+2026-12-29 03:22:30.405280: Pseudo dice [np.float32(0.9279), np.float32(0.6633)]
+2026-12-29 03:22:30.405367: Epoch time: 26.89 s
+2026-12-29 03:22:31.900092: 
+2026-12-29 03:22:31.900441: Epoch 104
+2026-12-29 03:22:31.900605: Current learning rate: 0.00616
+2026-12-29 03:22:58.748619: train_loss -0.5966
+2026-12-29 03:22:58.748996: val_loss -0.4687
+2026-12-29 03:22:58.749099: Pseudo dice [np.float32(0.9039), np.float32(0.6606)]
+2026-12-29 03:22:58.749190: Epoch time: 26.85 s
+2026-12-29 03:22:59.762556: 
+2026-12-29 03:22:59.762847: Epoch 105
+2026-12-29 03:22:59.762980: Current learning rate: 0.00612
+2026-12-29 03:23:26.603573: train_loss -0.5915
+2026-12-29 03:23:26.603985: val_loss -0.5976
+2026-12-29 03:23:26.604074: Pseudo dice [np.float32(0.9357), np.float32(0.6743)]
+2026-12-29 03:23:26.604165: Epoch time: 26.84 s
+2026-12-29 03:23:27.595698: 
+2026-12-29 03:23:27.595914: Epoch 106
+2026-12-29 03:23:27.596038: Current learning rate: 0.00609
+2026-12-29 03:23:54.442128: train_loss -0.5809
+2026-12-29 03:23:54.442419: val_loss -0.5627
+2026-12-29 03:23:54.442503: Pseudo dice [np.float32(0.936), np.float32(0.5633)]
+2026-12-29 03:23:54.442677: Epoch time: 26.85 s
+2026-12-29 03:23:55.443738: 
+2026-12-29 03:23:55.443956: Epoch 107
+2026-12-29 03:23:55.444088: Current learning rate: 0.00605
+2026-12-29 03:24:22.222482: train_loss -0.591
+2026-12-29 03:24:22.222781: val_loss -0.5586
+2026-12-29 03:24:22.222877: Pseudo dice [np.float32(0.951), np.float32(0.6592)]
+2026-12-29 03:24:22.223115: Epoch time: 26.78 s
+2026-12-29 03:24:23.216818: 
+2026-12-29 03:24:23.217124: Epoch 108
+2026-12-29 03:24:23.217312: Current learning rate: 0.00601
+2026-12-29 03:24:49.986196: train_loss -0.5727
+2026-12-29 03:24:49.986456: val_loss -0.5726
+2026-12-29 03:24:49.986611: Pseudo dice [np.float32(0.9416), np.float32(0.7335)]
+2026-12-29 03:24:49.986710: Epoch time: 26.77 s
+2026-12-29 03:24:50.986336: 
+2026-12-29 03:24:50.986815: Epoch 109
+2026-12-29 03:24:50.986956: Current learning rate: 0.00597
+2026-12-29 03:25:17.773368: train_loss -0.6025
+2026-12-29 03:25:17.773644: val_loss -0.5708
+2026-12-29 03:25:17.773821: Pseudo dice [np.float32(0.9394), np.float32(0.6302)]
+2026-12-29 03:25:17.773930: Epoch time: 26.79 s
+2026-12-29 03:25:18.761253: 
+2026-12-29 03:25:18.761472: Epoch 110
+2026-12-29 03:25:18.761621: Current learning rate: 0.00593
+2026-12-29 03:25:45.603619: train_loss -0.5634
+2026-12-29 03:25:45.604047: val_loss -0.5948
+2026-12-29 03:25:45.604136: Pseudo dice [np.float32(0.936), np.float32(0.7683)]
+2026-12-29 03:25:45.604228: Epoch time: 26.84 s
+2026-12-29 03:25:45.604298: Yayy! New best EMA pseudo Dice: 0.8044000267982483
+2026-12-29 03:25:46.801653: 
+2026-12-29 03:25:46.802112: Epoch 111
+2026-12-29 03:25:46.802306: Current learning rate: 0.0059
+2026-12-29 03:26:13.603831: train_loss -0.609
+2026-12-29 03:26:13.604093: val_loss -0.6045
+2026-12-29 03:26:13.604175: Pseudo dice [np.float32(0.9421), np.float32(0.7492)]
+2026-12-29 03:26:13.604271: Epoch time: 26.8 s
+2026-12-29 03:26:13.604490: Yayy! New best EMA pseudo Dice: 0.8084999918937683
+2026-12-29 03:26:14.821365: 
+2026-12-29 03:26:14.821855: Epoch 112
+2026-12-29 03:26:14.822034: Current learning rate: 0.00586
+2026-12-29 03:26:41.613105: train_loss -0.5845
+2026-12-29 03:26:41.613402: val_loss -0.558
+2026-12-29 03:26:41.613488: Pseudo dice [np.float32(0.9461), np.float32(0.6312)]
+2026-12-29 03:26:41.613650: Epoch time: 26.79 s
+2026-12-29 03:26:42.586046: 
+2026-12-29 03:26:42.586459: Epoch 113
+2026-12-29 03:26:42.586608: Current learning rate: 0.00582
+2026-12-29 03:27:09.427692: train_loss -0.6022
+2026-12-29 03:27:09.427984: val_loss -0.6296
+2026-12-29 03:27:09.428125: Pseudo dice [np.float32(0.949), np.float32(0.7864)]
+2026-12-29 03:27:09.428215: Epoch time: 26.84 s
+2026-12-29 03:27:09.428281: Yayy! New best EMA pseudo Dice: 0.8126000165939331
+2026-12-29 03:27:10.613097: 
+2026-12-29 03:27:10.613560: Epoch 114
+2026-12-29 03:27:10.613700: Current learning rate: 0.00578
+2026-12-29 03:27:37.399175: train_loss -0.5697
+2026-12-29 03:27:37.399534: val_loss -0.5596
+2026-12-29 03:27:37.399631: Pseudo dice [np.float32(0.9309), np.float32(0.6366)]
+2026-12-29 03:27:37.399776: Epoch time: 26.79 s
+2026-12-29 03:27:38.416841: 
+2026-12-29 03:27:38.417131: Epoch 115
+2026-12-29 03:27:38.417277: Current learning rate: 0.00574
+2026-12-29 03:28:05.303134: train_loss -0.6226
+2026-12-29 03:28:05.303396: val_loss -0.5971
+2026-12-29 03:28:05.303495: Pseudo dice [np.float32(0.937), np.float32(0.6123)]
+2026-12-29 03:28:05.303611: Epoch time: 26.89 s
+2026-12-29 03:28:06.291503: 
+2026-12-29 03:28:06.292014: Epoch 116
+2026-12-29 03:28:06.292150: Current learning rate: 0.0057
+2026-12-29 03:28:33.065084: train_loss -0.6152
+2026-12-29 03:28:33.065371: val_loss -0.4992
+2026-12-29 03:28:33.065457: Pseudo dice [np.float32(0.91), np.float32(0.3979)]
+2026-12-29 03:28:33.065572: Epoch time: 26.77 s
+2026-12-29 03:28:34.070524: 
+2026-12-29 03:28:34.070738: Epoch 117
+2026-12-29 03:28:34.070861: Current learning rate: 0.00567
+2026-12-29 03:29:00.864897: train_loss -0.588
+2026-12-29 03:29:00.865237: val_loss -0.5721
+2026-12-29 03:29:00.865375: Pseudo dice [np.float32(0.919), np.float32(0.706)]
+2026-12-29 03:29:00.865469: Epoch time: 26.8 s
+2026-12-29 03:29:01.875018: 
+2026-12-29 03:29:01.875406: Epoch 118
+2026-12-29 03:29:01.875554: Current learning rate: 0.00563
+2026-12-29 03:29:28.746234: train_loss -0.6053
+2026-12-29 03:29:28.746484: val_loss -0.5282
+2026-12-29 03:29:28.746593: Pseudo dice [np.float32(0.9252), np.float32(0.499)]
+2026-12-29 03:29:28.746696: Epoch time: 26.87 s
+2026-12-29 03:29:29.732198: 
+2026-12-29 03:29:29.732567: Epoch 119
+2026-12-29 03:29:29.732781: Current learning rate: 0.00559
+2026-12-29 03:29:56.541994: train_loss -0.6112
+2026-12-29 03:29:56.542247: val_loss -0.5306
+2026-12-29 03:29:56.542402: Pseudo dice [np.float32(0.9386), np.float32(0.6281)]
+2026-12-29 03:29:56.542493: Epoch time: 26.81 s
+2026-12-29 03:29:58.066999: 
+2026-12-29 03:29:58.067249: Epoch 120
+2026-12-29 03:29:58.067397: Current learning rate: 0.00555
+2026-12-29 03:30:24.967906: train_loss -0.6002
+2026-12-29 03:30:24.968159: val_loss -0.5687
+2026-12-29 03:30:24.968242: Pseudo dice [np.float32(0.9207), np.float32(0.7361)]
+2026-12-29 03:30:24.968327: Epoch time: 26.9 s
+2026-12-29 03:30:25.965206: 
+2026-12-29 03:30:25.965719: Epoch 121
+2026-12-29 03:30:25.965904: Current learning rate: 0.00551
+2026-12-29 03:30:52.846259: train_loss -0.6129
+2026-12-29 03:30:52.846615: val_loss -0.5591
+2026-12-29 03:30:52.846718: Pseudo dice [np.float32(0.9317), np.float32(0.4786)]
+2026-12-29 03:30:52.846807: Epoch time: 26.88 s
+2026-12-29 03:30:53.840293: 
+2026-12-29 03:30:53.840536: Epoch 122
+2026-12-29 03:30:53.840810: Current learning rate: 0.00547
+2026-12-29 03:31:20.817890: train_loss -0.6331
+2026-12-29 03:31:20.818169: val_loss -0.6668
+2026-12-29 03:31:20.818254: Pseudo dice [np.float32(0.9552), np.float32(0.7672)]
+2026-12-29 03:31:20.818342: Epoch time: 26.98 s
+2026-12-29 03:31:21.869485: 
+2026-12-29 03:31:21.869920: Epoch 123
+2026-12-29 03:31:21.870128: Current learning rate: 0.00544
+2026-12-29 03:31:48.738421: train_loss -0.6067
+2026-12-29 03:31:48.738691: val_loss -0.6262
+2026-12-29 03:31:48.738776: Pseudo dice [np.float32(0.9513), np.float32(0.7794)]
+2026-12-29 03:31:48.738866: Epoch time: 26.87 s
+2026-12-29 03:31:49.729947: 
+2026-12-29 03:31:49.730139: Epoch 124
+2026-12-29 03:31:49.730477: Current learning rate: 0.0054
+2026-12-29 03:32:16.532095: train_loss -0.6065
+2026-12-29 03:32:16.532412: val_loss -0.5716
+2026-12-29 03:32:16.532566: Pseudo dice [np.float32(0.9261), np.float32(0.4425)]
+2026-12-29 03:32:16.532673: Epoch time: 26.8 s
+2026-12-29 03:32:17.556504: 
+2026-12-29 03:32:17.556864: Epoch 125
+2026-12-29 03:32:17.556993: Current learning rate: 0.00536
+2026-12-29 03:32:44.395027: train_loss -0.607
+2026-12-29 03:32:44.395551: val_loss -0.5764
+2026-12-29 03:32:44.395644: Pseudo dice [np.float32(0.9346), np.float32(0.5976)]
+2026-12-29 03:32:44.395750: Epoch time: 26.84 s
+2026-12-29 03:32:45.399440: 
+2026-12-29 03:32:45.399811: Epoch 126
+2026-12-29 03:32:45.399941: Current learning rate: 0.00532
+2026-12-29 03:33:12.218621: train_loss -0.6303
+2026-12-29 03:33:12.218888: val_loss -0.5759
+2026-12-29 03:33:12.219024: Pseudo dice [np.float32(0.9281), np.float32(0.6632)]
+2026-12-29 03:33:12.219115: Epoch time: 26.82 s
+2026-12-29 03:33:13.210961: 
+2026-12-29 03:33:13.211230: Epoch 127
+2026-12-29 03:33:13.211367: Current learning rate: 0.00528
+2026-12-29 03:33:39.976218: train_loss -0.5952
+2026-12-29 03:33:39.976494: val_loss -0.6093
+2026-12-29 03:33:39.976603: Pseudo dice [np.float32(0.9495), np.float32(0.7837)]
+2026-12-29 03:33:39.976705: Epoch time: 26.77 s
+2026-12-29 03:33:40.993204: 
+2026-12-29 03:33:40.993546: Epoch 128
+2026-12-29 03:33:40.993689: Current learning rate: 0.00524
+2026-12-29 03:34:07.719307: train_loss -0.6106
+2026-12-29 03:34:07.719672: val_loss -0.5906
+2026-12-29 03:34:07.719769: Pseudo dice [np.float32(0.9361), np.float32(0.6732)]
+2026-12-29 03:34:07.719919: Epoch time: 26.73 s
+2026-12-29 03:34:08.708976: 
+2026-12-29 03:34:08.709193: Epoch 129
+2026-12-29 03:34:08.709315: Current learning rate: 0.0052
+2026-12-29 03:34:35.584240: train_loss -0.6175
+2026-12-29 03:34:35.584546: val_loss -0.6641
+2026-12-29 03:34:35.584645: Pseudo dice [np.float32(0.9564), np.float32(0.8074)]
+2026-12-29 03:34:35.584759: Epoch time: 26.88 s
+2026-12-29 03:34:36.581224: 
+2026-12-29 03:34:36.581532: Epoch 130
+2026-12-29 03:34:36.581675: Current learning rate: 0.00517
+2026-12-29 03:35:03.335158: train_loss -0.6273
+2026-12-29 03:35:03.335436: val_loss -0.5685
+2026-12-29 03:35:03.335540: Pseudo dice [np.float32(0.932), np.float32(0.4888)]
+2026-12-29 03:35:03.335706: Epoch time: 26.76 s
+2026-12-29 03:35:04.334139: 
+2026-12-29 03:35:04.334354: Epoch 131
+2026-12-29 03:35:04.334743: Current learning rate: 0.00513
+2026-12-29 03:35:31.164310: train_loss -0.6087
+2026-12-29 03:35:31.164587: val_loss -0.5962
+2026-12-29 03:35:31.164684: Pseudo dice [np.float32(0.9367), np.float32(0.7188)]
+2026-12-29 03:35:31.164774: Epoch time: 26.83 s
+2026-12-29 03:35:32.188834: 
+2026-12-29 03:35:32.189042: Epoch 132
+2026-12-29 03:35:32.189165: Current learning rate: 0.00509
+2026-12-29 03:35:59.072557: train_loss -0.609
+2026-12-29 03:35:59.072847: val_loss -0.5359
+2026-12-29 03:35:59.072931: Pseudo dice [np.float32(0.9147), np.float32(0.5513)]
+2026-12-29 03:35:59.073019: Epoch time: 26.88 s
+2026-12-29 03:36:00.075762: 
+2026-12-29 03:36:00.076062: Epoch 133
+2026-12-29 03:36:00.076193: Current learning rate: 0.00505
+2026-12-29 03:36:26.915664: train_loss -0.6259
+2026-12-29 03:36:26.915900: val_loss -0.5402
+2026-12-29 03:36:26.915981: Pseudo dice [np.float32(0.9432), np.float32(0.6701)]
+2026-12-29 03:36:26.916075: Epoch time: 26.84 s
+2026-12-29 03:36:27.921339: 
+2026-12-29 03:36:27.921567: Epoch 134
+2026-12-29 03:36:27.921699: Current learning rate: 0.00501
+2026-12-29 03:36:54.700775: train_loss -0.6266
+2026-12-29 03:36:54.701008: val_loss -0.6113
+2026-12-29 03:36:54.701090: Pseudo dice [np.float32(0.9369), np.float32(0.702)]
+2026-12-29 03:36:54.701176: Epoch time: 26.78 s
+2026-12-29 03:36:55.716022: 
+2026-12-29 03:36:55.716379: Epoch 135
+2026-12-29 03:36:55.716523: Current learning rate: 0.00497
+2026-12-29 03:37:22.520120: train_loss -0.6126
+2026-12-29 03:37:22.520423: val_loss -0.5192
+2026-12-29 03:37:22.520528: Pseudo dice [np.float32(0.9233), np.float32(0.4538)]
+2026-12-29 03:37:22.520627: Epoch time: 26.81 s
+2026-12-29 03:37:24.028800: 
+2026-12-29 03:37:24.029062: Epoch 136
+2026-12-29 03:37:24.029210: Current learning rate: 0.00493
+2026-12-29 03:37:50.853775: train_loss -0.6205
+2026-12-29 03:37:50.854054: val_loss -0.5849
+2026-12-29 03:37:50.854203: Pseudo dice [np.float32(0.9327), np.float32(0.7559)]
+2026-12-29 03:37:50.854295: Epoch time: 26.83 s
+2026-12-29 03:37:51.885185: 
+2026-12-29 03:37:51.885425: Epoch 137
+2026-12-29 03:37:51.885579: Current learning rate: 0.00489
+2026-12-29 03:38:18.740282: train_loss -0.6283
+2026-12-29 03:38:18.740605: val_loss -0.5474
+2026-12-29 03:38:18.740763: Pseudo dice [np.float32(0.9426), np.float32(0.569)]
+2026-12-29 03:38:18.740858: Epoch time: 26.86 s
+2026-12-29 03:38:19.784994: 
+2026-12-29 03:38:19.785404: Epoch 138
+2026-12-29 03:38:19.785654: Current learning rate: 0.00485
+2026-12-29 03:38:46.599870: train_loss -0.6287
+2026-12-29 03:38:46.600124: val_loss -0.6031
+2026-12-29 03:38:46.600207: Pseudo dice [np.float32(0.9238), np.float32(0.6132)]
+2026-12-29 03:38:46.600310: Epoch time: 26.82 s
+2026-12-29 03:38:47.615367: 
+2026-12-29 03:38:47.615750: Epoch 139
+2026-12-29 03:38:47.615886: Current learning rate: 0.00482
+2026-12-29 03:39:14.695145: train_loss -0.6445
+2026-12-29 03:39:14.695500: val_loss -0.6126
+2026-12-29 03:39:14.695667: Pseudo dice [np.float32(0.9556), np.float32(0.7382)]
+2026-12-29 03:39:14.695762: Epoch time: 27.08 s
+2026-12-29 03:39:15.700286: 
+2026-12-29 03:39:15.700643: Epoch 140
+2026-12-29 03:39:15.700794: Current learning rate: 0.00478
+2026-12-29 03:39:42.500729: train_loss -0.647
+2026-12-29 03:39:42.501056: val_loss -0.6079
+2026-12-29 03:39:42.501203: Pseudo dice [np.float32(0.9349), np.float32(0.8506)]
+2026-12-29 03:39:42.501296: Epoch time: 26.8 s
+2026-12-29 03:39:43.536642: 
+2026-12-29 03:39:43.536885: Epoch 141
+2026-12-29 03:39:43.537013: Current learning rate: 0.00474
+2026-12-29 03:40:10.397890: train_loss -0.623
+2026-12-29 03:40:10.398145: val_loss -0.4543
+2026-12-29 03:40:10.398229: Pseudo dice [np.float32(0.8861), np.float32(0.3748)]
+2026-12-29 03:40:10.398318: Epoch time: 26.86 s
+2026-12-29 03:40:11.402803: 
+2026-12-29 03:40:11.403160: Epoch 142
+2026-12-29 03:40:11.403289: Current learning rate: 0.0047
+2026-12-29 03:40:38.313497: train_loss -0.6037
+2026-12-29 03:40:38.313934: val_loss -0.6157
+2026-12-29 03:40:38.314072: Pseudo dice [np.float32(0.9471), np.float32(0.6748)]
+2026-12-29 03:40:38.314364: Epoch time: 26.91 s
+2026-12-29 03:40:39.439733: 
+2026-12-29 03:40:39.440232: Epoch 143
+2026-12-29 03:40:39.440425: Current learning rate: 0.00466
+2026-12-29 03:41:06.395072: train_loss -0.6327
+2026-12-29 03:41:06.395325: val_loss -0.536
+2026-12-29 03:41:06.395409: Pseudo dice [np.float32(0.9301), np.float32(0.5047)]
+2026-12-29 03:41:06.395496: Epoch time: 26.96 s
+2026-12-29 03:41:07.398270: 
+2026-12-29 03:41:07.398653: Epoch 144
+2026-12-29 03:41:07.398795: Current learning rate: 0.00462
+2026-12-29 03:41:34.320478: train_loss -0.6054
+2026-12-29 03:41:34.320754: val_loss -0.5323
+2026-12-29 03:41:34.320839: Pseudo dice [np.float32(0.9082), np.float32(0.5304)]
+2026-12-29 03:41:34.320926: Epoch time: 26.92 s
+2026-12-29 03:41:35.354936: 
+2026-12-29 03:41:35.355226: Epoch 145
+2026-12-29 03:41:35.355396: Current learning rate: 0.00458
+2026-12-29 03:42:02.203481: train_loss -0.6364
+2026-12-29 03:42:02.203832: val_loss -0.5202
+2026-12-29 03:42:02.203919: Pseudo dice [np.float32(0.9126), np.float32(0.4199)]
+2026-12-29 03:42:02.204044: Epoch time: 26.85 s
+2026-12-29 03:42:03.207049: 
+2026-12-29 03:42:03.207525: Epoch 146
+2026-12-29 03:42:03.207675: Current learning rate: 0.00454
+2026-12-29 03:42:30.082016: train_loss -0.6296
+2026-12-29 03:42:30.082276: val_loss -0.5846
+2026-12-29 03:42:30.082360: Pseudo dice [np.float32(0.9419), np.float32(0.7257)]
+2026-12-29 03:42:30.082450: Epoch time: 26.88 s
+2026-12-29 03:42:31.097710: 
+2026-12-29 03:42:31.098016: Epoch 147
+2026-12-29 03:42:31.098148: Current learning rate: 0.0045
+2026-12-29 03:42:57.932991: train_loss -0.6166
+2026-12-29 03:42:57.933244: val_loss -0.5727
+2026-12-29 03:42:57.933328: Pseudo dice [np.float32(0.9284), np.float32(0.5414)]
+2026-12-29 03:42:57.933413: Epoch time: 26.84 s
+2026-12-29 03:42:59.011069: 
+2026-12-29 03:42:59.011671: Epoch 148
+2026-12-29 03:42:59.011869: Current learning rate: 0.00446
+2026-12-29 03:43:25.863537: train_loss -0.6095
+2026-12-29 03:43:25.863837: val_loss -0.5714
+2026-12-29 03:43:25.863922: Pseudo dice [np.float32(0.9425), np.float32(0.6538)]
+2026-12-29 03:43:25.864009: Epoch time: 26.85 s
+2026-12-29 03:43:26.872278: 
+2026-12-29 03:43:26.872482: Epoch 149
+2026-12-29 03:43:26.872632: Current learning rate: 0.00442
+2026-12-29 03:43:53.731448: train_loss -0.627
+2026-12-29 03:43:53.731704: val_loss -0.5708
+2026-12-29 03:43:53.731787: Pseudo dice [np.float32(0.9216), np.float32(0.5154)]
+2026-12-29 03:43:53.731876: Epoch time: 26.86 s
+2026-12-29 03:43:54.969398: 
+2026-12-29 03:43:54.969788: Epoch 150
+2026-12-29 03:43:54.969920: Current learning rate: 0.00438
+2026-12-29 03:44:21.680546: train_loss -0.6367
+2026-12-29 03:44:21.680812: val_loss -0.6552
+2026-12-29 03:44:21.680896: Pseudo dice [np.float32(0.9478), np.float32(0.7057)]
+2026-12-29 03:44:21.680981: Epoch time: 26.71 s
+2026-12-29 03:44:23.176443: 
+2026-12-29 03:44:23.176726: Epoch 151
+2026-12-29 03:44:23.176875: Current learning rate: 0.00434
+2026-12-29 03:44:50.010321: train_loss -0.6451
+2026-12-29 03:44:50.010609: val_loss -0.5186
+2026-12-29 03:44:50.010705: Pseudo dice [np.float32(0.9259), np.float32(0.653)]
+2026-12-29 03:44:50.010795: Epoch time: 26.83 s
+2026-12-29 03:44:51.060467: 
+2026-12-29 03:44:51.060841: Epoch 152
+2026-12-29 03:44:51.060972: Current learning rate: 0.0043
+2026-12-29 03:45:17.946271: train_loss -0.648
+2026-12-29 03:45:17.946671: val_loss -0.5905
+2026-12-29 03:45:17.946775: Pseudo dice [np.float32(0.9367), np.float32(0.4482)]
+2026-12-29 03:45:17.946871: Epoch time: 26.89 s
+2026-12-29 03:45:18.966353: 
+2026-12-29 03:45:18.966619: Epoch 153
+2026-12-29 03:45:18.966835: Current learning rate: 0.00427
+2026-12-29 03:45:45.840881: train_loss -0.5965
+2026-12-29 03:45:45.841207: val_loss -0.6098
+2026-12-29 03:45:45.841291: Pseudo dice [np.float32(0.9376), np.float32(0.8481)]
+2026-12-29 03:45:45.841382: Epoch time: 26.88 s
+2026-12-29 03:45:46.864773: 
+2026-12-29 03:45:46.864985: Epoch 154
+2026-12-29 03:45:46.865109: Current learning rate: 0.00423
+2026-12-29 03:46:13.667847: train_loss -0.6258
+2026-12-29 03:46:13.668186: val_loss -0.5412
+2026-12-29 03:46:13.668275: Pseudo dice [np.float32(0.9215), np.float32(0.5788)]
+2026-12-29 03:46:13.668362: Epoch time: 26.8 s
+2026-12-29 03:46:14.696980: 
+2026-12-29 03:46:14.697476: Epoch 155
+2026-12-29 03:46:14.697922: Current learning rate: 0.00419
+2026-12-29 03:46:41.555847: train_loss -0.6351
+2026-12-29 03:46:41.556126: val_loss -0.6295
+2026-12-29 03:46:41.556210: Pseudo dice [np.float32(0.9347), np.float32(0.6406)]
+2026-12-29 03:46:41.556297: Epoch time: 26.86 s
+2026-12-29 03:46:42.581371: 
+2026-12-29 03:46:42.581613: Epoch 156
+2026-12-29 03:46:42.581738: Current learning rate: 0.00415
+2026-12-29 03:47:09.424865: train_loss -0.6343
+2026-12-29 03:47:09.425122: val_loss -0.5798
+2026-12-29 03:47:09.425207: Pseudo dice [np.float32(0.9446), np.float32(0.5873)]
+2026-12-29 03:47:09.425298: Epoch time: 26.84 s
+2026-12-29 03:47:10.457015: 
+2026-12-29 03:47:10.457313: Epoch 157
+2026-12-29 03:47:10.457442: Current learning rate: 0.00411
+2026-12-29 03:47:37.227926: train_loss -0.6572
+2026-12-29 03:47:37.228475: val_loss -0.6109
+2026-12-29 03:47:37.228611: Pseudo dice [np.float32(0.9417), np.float32(0.6516)]
+2026-12-29 03:47:37.228738: Epoch time: 26.77 s
+2026-12-29 03:47:38.275940: 
+2026-12-29 03:47:38.276371: Epoch 158
+2026-12-29 03:47:38.276505: Current learning rate: 0.00407
+2026-12-29 03:48:05.148896: train_loss -0.6683
+2026-12-29 03:48:05.149117: val_loss -0.5051
+2026-12-29 03:48:05.149201: Pseudo dice [np.float32(0.9098), np.float32(0.6114)]
+2026-12-29 03:48:05.149287: Epoch time: 26.87 s
+2026-12-29 03:48:06.177267: 
+2026-12-29 03:48:06.177483: Epoch 159
+2026-12-29 03:48:06.177774: Current learning rate: 0.00403
+2026-12-29 03:48:33.006810: train_loss -0.663
+2026-12-29 03:48:33.007055: val_loss -0.6541
+2026-12-29 03:48:33.007138: Pseudo dice [np.float32(0.9468), np.float32(0.7593)]
+2026-12-29 03:48:33.007226: Epoch time: 26.83 s
+2026-12-29 03:48:34.047034: 
+2026-12-29 03:48:34.047397: Epoch 160
+2026-12-29 03:48:34.047551: Current learning rate: 0.00399
+2026-12-29 03:49:00.840265: train_loss -0.6518
+2026-12-29 03:49:00.840538: val_loss -0.5594
+2026-12-29 03:49:00.840632: Pseudo dice [np.float32(0.9478), np.float32(0.637)]
+2026-12-29 03:49:00.840720: Epoch time: 26.79 s
+2026-12-29 03:49:01.883219: 
+2026-12-29 03:49:01.883406: Epoch 161
+2026-12-29 03:49:01.883551: Current learning rate: 0.00395
+2026-12-29 03:49:28.871416: train_loss -0.6445
+2026-12-29 03:49:28.871726: val_loss -0.5537
+2026-12-29 03:49:28.871808: Pseudo dice [np.float32(0.9288), np.float32(0.4759)]
+2026-12-29 03:49:28.871969: Epoch time: 26.99 s
+2026-12-29 03:49:29.924181: 
+2026-12-29 03:49:29.924611: Epoch 162
+2026-12-29 03:49:29.924741: Current learning rate: 0.00391
+2026-12-29 03:49:56.762863: train_loss -0.6299
+2026-12-29 03:49:56.763136: val_loss -0.5285
+2026-12-29 03:49:56.763218: Pseudo dice [np.float32(0.9233), np.float32(0.4519)]
+2026-12-29 03:49:56.763311: Epoch time: 26.84 s
+2026-12-29 03:49:57.786702: 
+2026-12-29 03:49:57.787030: Epoch 163
+2026-12-29 03:49:57.787256: Current learning rate: 0.00387
+2026-12-29 03:50:24.803085: train_loss -0.646
+2026-12-29 03:50:24.803324: val_loss -0.493
+2026-12-29 03:50:24.803408: Pseudo dice [np.float32(0.9152), np.float32(0.4956)]
+2026-12-29 03:50:24.803621: Epoch time: 27.02 s
+2026-12-29 03:50:25.839830: 
+2026-12-29 03:50:25.840239: Epoch 164
+2026-12-29 03:50:25.840371: Current learning rate: 0.00383
+2026-12-29 03:50:52.699185: train_loss -0.6444
+2026-12-29 03:50:52.699731: val_loss -0.5997
+2026-12-29 03:50:52.699830: Pseudo dice [np.float32(0.933), np.float32(0.5012)]
+2026-12-29 03:50:52.699924: Epoch time: 26.86 s
+2026-12-29 03:50:53.709462: 
+2026-12-29 03:50:53.709776: Epoch 165
+2026-12-29 03:50:53.709947: Current learning rate: 0.00379
+2026-12-29 03:51:20.508383: train_loss -0.6726
+2026-12-29 03:51:20.508706: val_loss -0.5626
+2026-12-29 03:51:20.508793: Pseudo dice [np.float32(0.9275), np.float32(0.6066)]
+2026-12-29 03:51:20.508887: Epoch time: 26.8 s
+2026-12-29 03:51:22.062187: 
+2026-12-29 03:51:22.062639: Epoch 166
+2026-12-29 03:51:22.062793: Current learning rate: 0.00375
+2026-12-29 03:51:48.871375: train_loss -0.6562
+2026-12-29 03:51:48.871709: val_loss -0.5912
+2026-12-29 03:51:48.871795: Pseudo dice [np.float32(0.938), np.float32(0.7877)]
+2026-12-29 03:51:48.871885: Epoch time: 26.81 s
+2026-12-29 03:51:49.892008: 
+2026-12-29 03:51:49.892504: Epoch 167
+2026-12-29 03:51:49.892658: Current learning rate: 0.00371
+2026-12-29 03:52:16.690728: train_loss -0.6353
+2026-12-29 03:52:16.691015: val_loss -0.6673
+2026-12-29 03:52:16.691100: Pseudo dice [np.float32(0.9536), np.float32(0.722)]
+2026-12-29 03:52:16.691193: Epoch time: 26.8 s
+2026-12-29 03:52:17.709161: 
+2026-12-29 03:52:17.709582: Epoch 168
+2026-12-29 03:52:17.709710: Current learning rate: 0.00367
+2026-12-29 03:52:44.557796: train_loss -0.6738
+2026-12-29 03:52:44.558094: val_loss -0.5492
+2026-12-29 03:52:44.558180: Pseudo dice [np.float32(0.9134), np.float32(0.5332)]
+2026-12-29 03:52:44.558268: Epoch time: 26.85 s
+2026-12-29 03:52:45.628003: 
+2026-12-29 03:52:45.628366: Epoch 169
+2026-12-29 03:52:45.628525: Current learning rate: 0.00363
+2026-12-29 03:53:12.508066: train_loss -0.6645
+2026-12-29 03:53:12.508348: val_loss -0.6509
+2026-12-29 03:53:12.508497: Pseudo dice [np.float32(0.9502), np.float32(0.7479)]
+2026-12-29 03:53:12.508613: Epoch time: 26.88 s
+2026-12-29 03:53:13.527859: 
+2026-12-29 03:53:13.528225: Epoch 170
+2026-12-29 03:53:13.528366: Current learning rate: 0.00359
+2026-12-29 03:53:40.360580: train_loss -0.6675
+2026-12-29 03:53:40.360900: val_loss -0.5952
+2026-12-29 03:53:40.360988: Pseudo dice [np.float32(0.9515), np.float32(0.8005)]
+2026-12-29 03:53:40.361077: Epoch time: 26.83 s
+2026-12-29 03:53:41.384453: 
+2026-12-29 03:53:41.384923: Epoch 171
+2026-12-29 03:53:41.385043: Current learning rate: 0.00355
+2026-12-29 03:54:08.277465: train_loss -0.6665
+2026-12-29 03:54:08.277829: val_loss -0.5977
+2026-12-29 03:54:08.277915: Pseudo dice [np.float32(0.9398), np.float32(0.6276)]
+2026-12-29 03:54:08.278011: Epoch time: 26.89 s
+2026-12-29 03:54:09.324143: 
+2026-12-29 03:54:09.324699: Epoch 172
+2026-12-29 03:54:09.324894: Current learning rate: 0.00351
+2026-12-29 03:54:36.171529: train_loss -0.6547
+2026-12-29 03:54:36.171781: val_loss -0.5956
+2026-12-29 03:54:36.171863: Pseudo dice [np.float32(0.9288), np.float32(0.5643)]
+2026-12-29 03:54:36.171951: Epoch time: 26.85 s
+2026-12-29 03:54:37.240854: 
+2026-12-29 03:54:37.241228: Epoch 173
+2026-12-29 03:54:37.241358: Current learning rate: 0.00346
+2026-12-29 03:55:04.120611: train_loss -0.6609
+2026-12-29 03:55:04.120887: val_loss -0.574
+2026-12-29 03:55:04.120975: Pseudo dice [np.float32(0.922), np.float32(0.5802)]
+2026-12-29 03:55:04.121072: Epoch time: 26.88 s
+2026-12-29 03:55:05.183802: 
+2026-12-29 03:55:05.184244: Epoch 174
+2026-12-29 03:55:05.184437: Current learning rate: 0.00342
+2026-12-29 03:55:32.009164: train_loss -0.6813
+2026-12-29 03:55:32.009437: val_loss -0.5545
+2026-12-29 03:55:32.009538: Pseudo dice [np.float32(0.9127), np.float32(0.3698)]
+2026-12-29 03:55:32.009637: Epoch time: 26.83 s
+2026-12-29 03:55:33.062970: 
+2026-12-29 03:55:33.063361: Epoch 175
+2026-12-29 03:55:33.063524: Current learning rate: 0.00338
+2026-12-29 03:55:59.920370: train_loss -0.6515
+2026-12-29 03:55:59.920645: val_loss -0.6034
+2026-12-29 03:55:59.920730: Pseudo dice [np.float32(0.9455), np.float32(0.7404)]
+2026-12-29 03:55:59.920817: Epoch time: 26.86 s
+2026-12-29 03:56:00.959157: 
+2026-12-29 03:56:00.959363: Epoch 176
+2026-12-29 03:56:00.959533: Current learning rate: 0.00334
+2026-12-29 03:56:37.647464: train_loss -0.6721
+2026-12-29 03:56:37.647742: val_loss -0.6291
+2026-12-29 03:56:37.647827: Pseudo dice [np.float32(0.9241), np.float32(0.7064)]
+2026-12-29 03:56:37.647914: Epoch time: 36.69 s
+2026-12-29 03:56:38.673633: 
+2026-12-29 03:56:38.673943: Epoch 177
+2026-12-29 03:56:38.674068: Current learning rate: 0.0033
+2026-12-29 03:57:07.267232: train_loss -0.6948
+2026-12-29 03:57:07.267494: val_loss -0.5842
+2026-12-29 03:57:07.267603: Pseudo dice [np.float32(0.9325), np.float32(0.6427)]
+2026-12-29 03:57:07.267691: Epoch time: 28.59 s
+2026-12-29 03:57:08.306708: 
+2026-12-29 03:57:08.307178: Epoch 178
+2026-12-29 03:57:08.307322: Current learning rate: 0.00326
+2026-12-29 03:57:35.217164: train_loss -0.6839
+2026-12-29 03:57:35.217450: val_loss -0.5801
+2026-12-29 03:57:35.217643: Pseudo dice [np.float32(0.9339), np.float32(0.3818)]
+2026-12-29 03:57:35.217737: Epoch time: 26.91 s
+2026-12-29 03:57:36.242830: 
+2026-12-29 03:57:36.243163: Epoch 179
+2026-12-29 03:57:36.243293: Current learning rate: 0.00322
+2026-12-29 03:58:03.075959: train_loss -0.6788
+2026-12-29 03:58:03.076222: val_loss -0.6216
+2026-12-29 03:58:03.076305: Pseudo dice [np.float32(0.9405), np.float32(0.7612)]
+2026-12-29 03:58:03.076407: Epoch time: 26.83 s
+2026-12-29 03:58:04.119095: 
+2026-12-29 03:58:04.119382: Epoch 180
+2026-12-29 03:58:04.119533: Current learning rate: 0.00318
+2026-12-29 03:58:30.949652: train_loss -0.6712
+2026-12-29 03:58:30.950065: val_loss -0.4974
+2026-12-29 03:58:30.950153: Pseudo dice [np.float32(0.8863), np.float32(0.4342)]
+2026-12-29 03:58:30.950241: Epoch time: 26.83 s
+2026-12-29 03:58:32.506971: 
+2026-12-29 03:58:32.507412: Epoch 181
+2026-12-29 03:58:32.507578: Current learning rate: 0.00314
+2026-12-29 03:58:59.425897: train_loss -0.6616
+2026-12-29 03:58:59.426179: val_loss -0.603
+2026-12-29 03:58:59.426261: Pseudo dice [np.float32(0.9353), np.float32(0.7114)]
+2026-12-29 03:58:59.426359: Epoch time: 26.92 s
+2026-12-29 03:59:00.465185: 
+2026-12-29 03:59:00.465905: Epoch 182
+2026-12-29 03:59:00.466046: Current learning rate: 0.0031
+2026-12-29 03:59:27.435119: train_loss -0.659
+2026-12-29 03:59:27.435499: val_loss -0.645
+2026-12-29 03:59:27.435645: Pseudo dice [np.float32(0.9516), np.float32(0.7695)]
+2026-12-29 03:59:27.435768: Epoch time: 26.97 s
+2026-12-29 03:59:28.537639: 
+2026-12-29 03:59:28.538018: Epoch 183
+2026-12-29 03:59:28.538150: Current learning rate: 0.00306
+2026-12-29 03:59:55.575723: train_loss -0.6777
+2026-12-29 03:59:55.576047: val_loss -0.5236
+2026-12-29 03:59:55.576135: Pseudo dice [np.float32(0.9068), np.float32(0.5613)]
+2026-12-29 03:59:55.576224: Epoch time: 27.04 s
+2026-12-29 03:59:56.635952: 
+2026-12-29 03:59:56.636320: Epoch 184
+2026-12-29 03:59:56.636522: Current learning rate: 0.00302
+2026-12-29 04:00:23.487822: train_loss -0.6775
+2026-12-29 04:00:23.488114: val_loss -0.5952
+2026-12-29 04:00:23.488197: Pseudo dice [np.float32(0.9369), np.float32(0.7007)]
+2026-12-29 04:00:23.488283: Epoch time: 26.85 s
+2026-12-29 04:00:24.507001: 
+2026-12-29 04:00:24.507247: Epoch 185
+2026-12-29 04:00:24.507447: Current learning rate: 0.00297
+2026-12-29 04:00:51.397546: train_loss -0.6584
+2026-12-29 04:00:51.397850: val_loss -0.5727
+2026-12-29 04:00:51.398034: Pseudo dice [np.float32(0.9393), np.float32(0.4997)]
+2026-12-29 04:00:51.398133: Epoch time: 26.89 s
+2026-12-29 04:00:52.439082: 
+2026-12-29 04:00:52.439468: Epoch 186
+2026-12-29 04:00:52.439616: Current learning rate: 0.00293
+2026-12-29 04:01:19.318441: train_loss -0.6853
+2026-12-29 04:01:19.318815: val_loss -0.6723
+2026-12-29 04:01:19.318900: Pseudo dice [np.float32(0.9636), np.float32(0.7914)]
+2026-12-29 04:01:19.318992: Epoch time: 26.88 s
+2026-12-29 04:01:20.340151: 
+2026-12-29 04:01:20.340662: Epoch 187
+2026-12-29 04:01:20.340812: Current learning rate: 0.00289
+2026-12-29 04:01:47.193661: train_loss -0.6789
+2026-12-29 04:01:47.193912: val_loss -0.6696
+2026-12-29 04:01:47.193995: Pseudo dice [np.float32(0.9504), np.float32(0.7631)]
+2026-12-29 04:01:47.194082: Epoch time: 26.85 s
+2026-12-29 04:01:48.209498: 
+2026-12-29 04:01:48.209770: Epoch 188
+2026-12-29 04:01:48.209900: Current learning rate: 0.00285
+2026-12-29 04:02:15.135878: train_loss -0.6753
+2026-12-29 04:02:15.136149: val_loss -0.5982
+2026-12-29 04:02:15.136232: Pseudo dice [np.float32(0.9426), np.float32(0.7374)]
+2026-12-29 04:02:15.136329: Epoch time: 26.93 s
+2026-12-29 04:02:16.161661: 
+2026-12-29 04:02:16.161876: Epoch 189
+2026-12-29 04:02:16.162001: Current learning rate: 0.00281
+2026-12-29 04:02:43.014948: train_loss -0.6407
+2026-12-29 04:02:43.015214: val_loss -0.6178
+2026-12-29 04:02:43.015307: Pseudo dice [np.float32(0.9543), np.float32(0.7064)]
+2026-12-29 04:02:43.015396: Epoch time: 26.85 s
+2026-12-29 04:02:44.072567: 
+2026-12-29 04:02:44.072957: Epoch 190
+2026-12-29 04:02:44.073139: Current learning rate: 0.00277
+2026-12-29 04:03:10.928747: train_loss -0.6713
+2026-12-29 04:03:10.929315: val_loss -0.5561
+2026-12-29 04:03:10.929407: Pseudo dice [np.float32(0.9162), np.float32(0.4457)]
+2026-12-29 04:03:10.929504: Epoch time: 26.86 s
+2026-12-29 04:03:11.968109: 
+2026-12-29 04:03:11.968610: Epoch 191
+2026-12-29 04:03:11.968755: Current learning rate: 0.00273
+2026-12-29 04:03:38.863557: train_loss -0.6903
+2026-12-29 04:03:38.863874: val_loss -0.675
+2026-12-29 04:03:38.863959: Pseudo dice [np.float32(0.9621), np.float32(0.8046)]
+2026-12-29 04:03:38.864051: Epoch time: 26.9 s
+2026-12-29 04:03:39.925836: 
+2026-12-29 04:03:39.926229: Epoch 192
+2026-12-29 04:03:39.926459: Current learning rate: 0.00268
+2026-12-29 04:04:06.800426: train_loss -0.6716
+2026-12-29 04:04:06.800694: val_loss -0.6262
+2026-12-29 04:04:06.800777: Pseudo dice [np.float32(0.9536), np.float32(0.6636)]
+2026-12-29 04:04:06.800864: Epoch time: 26.88 s
+2026-12-29 04:04:07.835413: 
+2026-12-29 04:04:07.835667: Epoch 193
+2026-12-29 04:04:07.835811: Current learning rate: 0.00264
+2026-12-29 04:04:34.716125: train_loss -0.6676
+2026-12-29 04:04:34.716396: val_loss -0.592
+2026-12-29 04:04:34.716479: Pseudo dice [np.float32(0.9353), np.float32(0.4781)]
+2026-12-29 04:04:34.716595: Epoch time: 26.88 s
+2026-12-29 04:04:35.768720: 
+2026-12-29 04:04:35.769059: Epoch 194
+2026-12-29 04:04:35.769195: Current learning rate: 0.0026
+2026-12-29 04:05:02.623813: train_loss -0.6665
+2026-12-29 04:05:02.624051: val_loss -0.5785
+2026-12-29 04:05:02.624134: Pseudo dice [np.float32(0.9323), np.float32(0.4895)]
+2026-12-29 04:05:02.624221: Epoch time: 26.86 s
+2026-12-29 04:05:03.657734: 
+2026-12-29 04:05:03.658069: Epoch 195
+2026-12-29 04:05:03.658203: Current learning rate: 0.00256
+2026-12-29 04:05:30.531299: train_loss -0.6638
+2026-12-29 04:05:30.531656: val_loss -0.5687
+2026-12-29 04:05:30.531750: Pseudo dice [np.float32(0.9334), np.float32(0.4655)]
+2026-12-29 04:05:30.531839: Epoch time: 26.87 s
+2026-12-29 04:05:32.111372: 
+2026-12-29 04:05:32.111872: Epoch 196
+2026-12-29 04:05:32.112003: Current learning rate: 0.00252
+2026-12-29 04:05:59.079947: train_loss -0.7171
+2026-12-29 04:05:59.080214: val_loss -0.5451
+2026-12-29 04:05:59.080307: Pseudo dice [np.float32(0.9355), np.float32(0.614)]
+2026-12-29 04:05:59.080412: Epoch time: 26.97 s
+2026-12-29 04:06:00.153295: 
+2026-12-29 04:06:00.153849: Epoch 197
+2026-12-29 04:06:00.154115: Current learning rate: 0.00248
+2026-12-29 04:06:27.338055: train_loss -0.6745
+2026-12-29 04:06:27.338329: val_loss -0.5578
+2026-12-29 04:06:27.338412: Pseudo dice [np.float32(0.9239), np.float32(0.5741)]
+2026-12-29 04:06:27.338573: Epoch time: 27.19 s
+2026-12-29 04:06:28.377246: 
+2026-12-29 04:06:28.377669: Epoch 198
+2026-12-29 04:06:28.377799: Current learning rate: 0.00243
+2026-12-29 04:06:55.309560: train_loss -0.693
+2026-12-29 04:06:55.309825: val_loss -0.5802
+2026-12-29 04:06:55.309909: Pseudo dice [np.float32(0.948), np.float32(0.5729)]
+2026-12-29 04:06:55.309995: Epoch time: 26.93 s
+2026-12-29 04:06:56.345370: 
+2026-12-29 04:06:56.345672: Epoch 199
+2026-12-29 04:06:56.345804: Current learning rate: 0.00239
+2026-12-29 04:07:23.270531: train_loss -0.6946
+2026-12-29 04:07:23.270782: val_loss -0.5641
+2026-12-29 04:07:23.270864: Pseudo dice [np.float32(0.9286), np.float32(0.4425)]
+2026-12-29 04:07:23.270952: Epoch time: 26.93 s
+2026-12-29 04:07:24.589307: 
+2026-12-29 04:07:24.589592: Epoch 200
+2026-12-29 04:07:24.589761: Current learning rate: 0.00235
+2026-12-29 04:07:51.405069: train_loss -0.6972
+2026-12-29 04:07:51.405318: val_loss -0.5622
+2026-12-29 04:07:51.405403: Pseudo dice [np.float32(0.9432), np.float32(0.686)]
+2026-12-29 04:07:51.405491: Epoch time: 26.82 s
+2026-12-29 04:07:52.463670: 
+2026-12-29 04:07:52.463896: Epoch 201
+2026-12-29 04:07:52.464108: Current learning rate: 0.00231
+2026-12-29 04:08:19.316768: train_loss -0.6844
+2026-12-29 04:08:19.317024: val_loss -0.5731
+2026-12-29 04:08:19.317106: Pseudo dice [np.float32(0.9434), np.float32(0.5504)]
+2026-12-29 04:08:19.317201: Epoch time: 26.85 s
+2026-12-29 04:08:20.377297: 
+2026-12-29 04:08:20.377590: Epoch 202
+2026-12-29 04:08:20.377727: Current learning rate: 0.00226
+2026-12-29 04:08:47.333373: train_loss -0.6956
+2026-12-29 04:08:47.333667: val_loss -0.6259
+2026-12-29 04:08:47.333751: Pseudo dice [np.float32(0.9377), np.float32(0.655)]
+2026-12-29 04:08:47.333838: Epoch time: 26.96 s
+2026-12-29 04:08:48.381100: 
+2026-12-29 04:08:48.381356: Epoch 203
+2026-12-29 04:08:48.381477: Current learning rate: 0.00222
+2026-12-29 04:09:15.478064: train_loss -0.6688
+2026-12-29 04:09:15.478438: val_loss -0.5275
+2026-12-29 04:09:15.478542: Pseudo dice [np.float32(0.8971), np.float32(0.4419)]
+2026-12-29 04:09:15.478768: Epoch time: 27.1 s
+2026-12-29 04:09:16.536273: 
+2026-12-29 04:09:16.536806: Epoch 204
+2026-12-29 04:09:16.537034: Current learning rate: 0.00218
+2026-12-29 04:09:43.489291: train_loss -0.6702
+2026-12-29 04:09:43.489530: val_loss -0.5981
+2026-12-29 04:09:43.489758: Pseudo dice [np.float32(0.9399), np.float32(0.6606)]
+2026-12-29 04:09:43.489851: Epoch time: 26.95 s
+2026-12-29 04:09:44.538365: 
+2026-12-29 04:09:44.538754: Epoch 205
+2026-12-29 04:09:44.538889: Current learning rate: 0.00214
+2026-12-29 04:10:11.410246: train_loss -0.6761
+2026-12-29 04:10:11.410528: val_loss -0.5983
+2026-12-29 04:10:11.410639: Pseudo dice [np.float32(0.9426), np.float32(0.6133)]
+2026-12-29 04:10:11.410733: Epoch time: 26.87 s
+2026-12-29 04:10:12.430949: 
+2026-12-29 04:10:12.431209: Epoch 206
+2026-12-29 04:10:12.431339: Current learning rate: 0.00209
+2026-12-29 04:10:39.337551: train_loss -0.7039
+2026-12-29 04:10:39.337899: val_loss -0.5841
+2026-12-29 04:10:39.337989: Pseudo dice [np.float32(0.9388), np.float32(0.5111)]
+2026-12-29 04:10:39.338082: Epoch time: 26.91 s
+2026-12-29 04:10:40.351193: 
+2026-12-29 04:10:40.351404: Epoch 207
+2026-12-29 04:10:40.351583: Current learning rate: 0.00205
+2026-12-29 04:11:07.164184: train_loss -0.7179
+2026-12-29 04:11:07.164434: val_loss -0.6003
+2026-12-29 04:11:07.164534: Pseudo dice [np.float32(0.9417), np.float32(0.6291)]
+2026-12-29 04:11:07.164741: Epoch time: 26.81 s
+2026-12-29 04:11:08.175645: 
+2026-12-29 04:11:08.175938: Epoch 208
+2026-12-29 04:11:08.176113: Current learning rate: 0.00201
+2026-12-29 04:11:35.082276: train_loss -0.6891
+2026-12-29 04:11:35.082549: val_loss -0.57
+2026-12-29 04:11:35.082639: Pseudo dice [np.float32(0.9095), np.float32(0.5506)]
+2026-12-29 04:11:35.082728: Epoch time: 26.91 s
+2026-12-29 04:11:36.116438: 
+2026-12-29 04:11:36.116870: Epoch 209
+2026-12-29 04:11:36.117063: Current learning rate: 0.00196
+2026-12-29 04:12:02.932333: train_loss -0.6863
+2026-12-29 04:12:02.932652: val_loss -0.6377
+2026-12-29 04:12:02.932739: Pseudo dice [np.float32(0.9228), np.float32(0.6908)]
+2026-12-29 04:12:02.932832: Epoch time: 26.82 s
+2026-12-29 04:12:03.933006: 
+2026-12-29 04:12:03.933351: Epoch 210
+2026-12-29 04:12:03.933484: Current learning rate: 0.00192
+2026-12-29 04:12:30.833987: train_loss -0.7009
+2026-12-29 04:12:30.834271: val_loss -0.5922
+2026-12-29 04:12:30.834354: Pseudo dice [np.float32(0.9346), np.float32(0.5849)]
+2026-12-29 04:12:30.834442: Epoch time: 26.9 s
+2026-12-29 04:12:32.322485: 
+2026-12-29 04:12:32.322846: Epoch 211
+2026-12-29 04:12:32.322986: Current learning rate: 0.00188
+2026-12-29 04:12:59.127436: train_loss -0.6854
+2026-12-29 04:12:59.127713: val_loss -0.6123
+2026-12-29 04:12:59.127796: Pseudo dice [np.float32(0.9547), np.float32(0.5311)]
+2026-12-29 04:12:59.127882: Epoch time: 26.81 s
+2026-12-29 04:13:00.159360: 
+2026-12-29 04:13:00.159883: Epoch 212
+2026-12-29 04:13:00.160089: Current learning rate: 0.00184
+2026-12-29 04:13:27.038389: train_loss -0.6939
+2026-12-29 04:13:27.038661: val_loss -0.549
+2026-12-29 04:13:27.038747: Pseudo dice [np.float32(0.9396), np.float32(0.5241)]
+2026-12-29 04:13:27.038835: Epoch time: 26.88 s
+2026-12-29 04:13:28.044850: 
+2026-12-29 04:13:28.045446: Epoch 213
+2026-12-29 04:13:28.045599: Current learning rate: 0.00179
+2026-12-29 04:13:54.966625: train_loss -0.6911
+2026-12-29 04:13:54.967060: val_loss -0.5594
+2026-12-29 04:13:54.967217: Pseudo dice [np.float32(0.9395), np.float32(0.5676)]
+2026-12-29 04:13:54.967322: Epoch time: 26.92 s
+2026-12-29 04:13:55.989415: 
+2026-12-29 04:13:55.989777: Epoch 214
+2026-12-29 04:13:55.989947: Current learning rate: 0.00175
+2026-12-29 04:14:22.837288: train_loss -0.7161
+2026-12-29 04:14:22.837636: val_loss -0.5972
+2026-12-29 04:14:22.837750: Pseudo dice [np.float32(0.9394), np.float32(0.6474)]
+2026-12-29 04:14:22.837919: Epoch time: 26.85 s
+2026-12-29 04:14:23.849759: 
+2026-12-29 04:14:23.850094: Epoch 215
+2026-12-29 04:14:23.850244: Current learning rate: 0.0017
+2026-12-29 04:14:50.711929: train_loss -0.7122
+2026-12-29 04:14:50.712242: val_loss -0.6104
+2026-12-29 04:14:50.712332: Pseudo dice [np.float32(0.9285), np.float32(0.4616)]
+2026-12-29 04:14:50.712421: Epoch time: 26.86 s
+2026-12-29 04:14:51.706922: 
+2026-12-29 04:14:51.707166: Epoch 216
+2026-12-29 04:14:51.707295: Current learning rate: 0.00166
+2026-12-29 04:15:18.521047: train_loss -0.7319
+2026-12-29 04:15:18.521293: val_loss -0.6416
+2026-12-29 04:15:18.521487: Pseudo dice [np.float32(0.9509), np.float32(0.7493)]
+2026-12-29 04:15:18.521618: Epoch time: 26.82 s
+2026-12-29 04:15:19.513129: 
+2026-12-29 04:15:19.513531: Epoch 217
+2026-12-29 04:15:19.513736: Current learning rate: 0.00162
+2026-12-29 04:15:46.385338: train_loss -0.7007
+2026-12-29 04:15:46.385611: val_loss -0.5872
+2026-12-29 04:15:46.385695: Pseudo dice [np.float32(0.94), np.float32(0.4917)]
+2026-12-29 04:15:46.385781: Epoch time: 26.87 s
+2026-12-29 04:15:47.378000: 
+2026-12-29 04:15:47.378485: Epoch 218
+2026-12-29 04:15:47.378685: Current learning rate: 0.00157
+2026-12-29 04:16:14.110942: train_loss -0.6752
+2026-12-29 04:16:14.111421: val_loss -0.6429
+2026-12-29 04:16:14.111524: Pseudo dice [np.float32(0.957), np.float32(0.7524)]
+2026-12-29 04:16:14.111623: Epoch time: 26.73 s
+2026-12-29 04:16:15.096786: 
+2026-12-29 04:16:15.097026: Epoch 219
+2026-12-29 04:16:15.097164: Current learning rate: 0.00153
+2026-12-29 04:16:41.949859: train_loss -0.7192
+2026-12-29 04:16:41.950150: val_loss -0.6144
+2026-12-29 04:16:41.950301: Pseudo dice [np.float32(0.9307), np.float32(0.6188)]
+2026-12-29 04:16:41.950414: Epoch time: 26.85 s
+2026-12-29 04:16:42.949968: 
+2026-12-29 04:16:42.950428: Epoch 220
+2026-12-29 04:16:42.950611: Current learning rate: 0.00148
+2026-12-29 04:17:09.825322: train_loss -0.7051
+2026-12-29 04:17:09.825624: val_loss -0.6445
+2026-12-29 04:17:09.825826: Pseudo dice [np.float32(0.9458), np.float32(0.7543)]
+2026-12-29 04:17:09.825925: Epoch time: 26.88 s
+2026-12-29 04:17:10.831422: 
+2026-12-29 04:17:10.831812: Epoch 221
+2026-12-29 04:17:10.831943: Current learning rate: 0.00144
+2026-12-29 04:17:37.744280: train_loss -0.7171
+2026-12-29 04:17:37.744562: val_loss -0.6148
+2026-12-29 04:17:37.744663: Pseudo dice [np.float32(0.9424), np.float32(0.7004)]
+2026-12-29 04:17:37.744756: Epoch time: 26.91 s
+2026-12-29 04:17:38.769072: 
+2026-12-29 04:17:38.769479: Epoch 222
+2026-12-29 04:17:38.769632: Current learning rate: 0.00139
+2026-12-29 04:18:05.633978: train_loss -0.7074
+2026-12-29 04:18:05.634248: val_loss -0.6075
+2026-12-29 04:18:05.634330: Pseudo dice [np.float32(0.9466), np.float32(0.4427)]
+2026-12-29 04:18:05.634418: Epoch time: 26.87 s
+2026-12-29 04:18:06.636606: 
+2026-12-29 04:18:06.637220: Epoch 223
+2026-12-29 04:18:06.637432: Current learning rate: 0.00135
+2026-12-29 04:18:33.559162: train_loss -0.7095
+2026-12-29 04:18:33.559419: val_loss -0.6411
+2026-12-29 04:18:33.559501: Pseudo dice [np.float32(0.9481), np.float32(0.6217)]
+2026-12-29 04:18:33.559712: Epoch time: 26.92 s
+2026-12-29 04:18:34.594483: 
+2026-12-29 04:18:34.594763: Epoch 224
+2026-12-29 04:18:34.594888: Current learning rate: 0.0013
+2026-12-29 04:19:01.607659: train_loss -0.6973
+2026-12-29 04:19:01.607938: val_loss -0.5912
+2026-12-29 04:19:01.608042: Pseudo dice [np.float32(0.9285), np.float32(0.6126)]
+2026-12-29 04:19:01.608136: Epoch time: 27.01 s
+2026-12-29 04:19:02.630386: 
+2026-12-29 04:19:02.630683: Epoch 225
+2026-12-29 04:19:02.630810: Current learning rate: 0.00126
+2026-12-29 04:19:29.686441: train_loss -0.7006
+2026-12-29 04:19:29.686716: val_loss -0.6067
+2026-12-29 04:19:29.686798: Pseudo dice [np.float32(0.9481), np.float32(0.6604)]
+2026-12-29 04:19:29.686886: Epoch time: 27.06 s
+2026-12-29 04:19:30.675990: 
+2026-12-29 04:19:30.676311: Epoch 226
+2026-12-29 04:19:30.676485: Current learning rate: 0.00121
+2026-12-29 04:19:57.600093: train_loss -0.7112
+2026-12-29 04:19:57.600369: val_loss -0.6237
+2026-12-29 04:19:57.600453: Pseudo dice [np.float32(0.9392), np.float32(0.5701)]
+2026-12-29 04:19:57.600568: Epoch time: 26.93 s
+2026-12-29 04:19:58.580061: 
+2026-12-29 04:19:58.580322: Epoch 227
+2026-12-29 04:19:58.580447: Current learning rate: 0.00117
+2026-12-29 04:20:25.468413: train_loss -0.6866
+2026-12-29 04:20:25.468758: val_loss -0.6549
+2026-12-29 04:20:25.468844: Pseudo dice [np.float32(0.945), np.float32(0.6122)]
+2026-12-29 04:20:25.468937: Epoch time: 26.89 s
+2026-12-29 04:20:27.012846: 
+2026-12-29 04:20:27.013195: Epoch 228
+2026-12-29 04:20:27.013382: Current learning rate: 0.00112
+2026-12-29 04:20:53.846482: train_loss -0.7043
+2026-12-29 04:20:53.846835: val_loss -0.6173
+2026-12-29 04:20:53.846943: Pseudo dice [np.float32(0.939), np.float32(0.5744)]
+2026-12-29 04:20:53.847050: Epoch time: 26.83 s
+2026-12-29 04:20:54.876409: 
+2026-12-29 04:20:54.876847: Epoch 229
+2026-12-29 04:20:54.877016: Current learning rate: 0.00108
+2026-12-29 04:21:21.773237: train_loss -0.7197
+2026-12-29 04:21:21.773732: val_loss -0.6293
+2026-12-29 04:21:21.773822: Pseudo dice [np.float32(0.9536), np.float32(0.6626)]
+2026-12-29 04:21:21.773992: Epoch time: 26.9 s
+2026-12-29 04:21:22.778004: 
+2026-12-29 04:21:22.778590: Epoch 230
+2026-12-29 04:21:22.778727: Current learning rate: 0.00103
+2026-12-29 04:21:49.594114: train_loss -0.723
+2026-12-29 04:21:49.594381: val_loss -0.6063
+2026-12-29 04:21:49.594464: Pseudo dice [np.float32(0.9284), np.float32(0.5583)]
+2026-12-29 04:21:49.594576: Epoch time: 26.82 s
+2026-12-29 04:21:50.585560: 
+2026-12-29 04:21:50.586033: Epoch 231
+2026-12-29 04:21:50.586364: Current learning rate: 0.00098
+2026-12-29 04:22:17.461026: train_loss -0.7096
+2026-12-29 04:22:17.461302: val_loss -0.5964
+2026-12-29 04:22:17.461387: Pseudo dice [np.float32(0.933), np.float32(0.626)]
+2026-12-29 04:22:17.461475: Epoch time: 26.88 s
+2026-12-29 04:22:18.446570: 
+2026-12-29 04:22:18.446909: Epoch 232
+2026-12-29 04:22:18.447048: Current learning rate: 0.00094
+2026-12-29 04:22:45.376952: train_loss -0.7054
+2026-12-29 04:22:45.377217: val_loss -0.6416
+2026-12-29 04:22:45.377300: Pseudo dice [np.float32(0.9527), np.float32(0.7671)]
+2026-12-29 04:22:45.377388: Epoch time: 26.93 s
+2026-12-29 04:22:46.359132: 
+2026-12-29 04:22:46.359412: Epoch 233
+2026-12-29 04:22:46.359558: Current learning rate: 0.00089
+2026-12-29 04:23:13.244494: train_loss -0.7031
+2026-12-29 04:23:13.244852: val_loss -0.6505
+2026-12-29 04:23:13.244954: Pseudo dice [np.float32(0.9472), np.float32(0.4561)]
+2026-12-29 04:23:13.245047: Epoch time: 26.89 s
+2026-12-29 04:23:14.253993: 
+2026-12-29 04:23:14.254285: Epoch 234
+2026-12-29 04:23:14.254411: Current learning rate: 0.00084
+2026-12-29 04:23:41.159263: train_loss -0.7226
+2026-12-29 04:23:41.159774: val_loss -0.607
+2026-12-29 04:23:41.159865: Pseudo dice [np.float32(0.954), np.float32(0.6789)]
+2026-12-29 04:23:41.159970: Epoch time: 26.91 s
+2026-12-29 04:23:42.182447: 
+2026-12-29 04:23:42.182688: Epoch 235
+2026-12-29 04:23:42.182811: Current learning rate: 0.00079
+2026-12-29 04:24:09.070640: train_loss -0.7096
+2026-12-29 04:24:09.070988: val_loss -0.5972
+2026-12-29 04:24:09.071075: Pseudo dice [np.float32(0.942), np.float32(0.5725)]
+2026-12-29 04:24:09.071171: Epoch time: 26.89 s
+2026-12-29 04:24:10.095672: 
+2026-12-29 04:24:10.096008: Epoch 236
+2026-12-29 04:24:10.096144: Current learning rate: 0.00075
+2026-12-29 04:24:36.968699: train_loss -0.7125
+2026-12-29 04:24:36.969191: val_loss -0.629
+2026-12-29 04:24:36.969287: Pseudo dice [np.float32(0.9561), np.float32(0.6905)]
+2026-12-29 04:24:36.969386: Epoch time: 26.87 s
+2026-12-29 04:24:37.982892: 
+2026-12-29 04:24:37.983141: Epoch 237
+2026-12-29 04:24:37.983336: Current learning rate: 0.0007
+2026-12-29 04:25:04.821905: train_loss -0.715
+2026-12-29 04:25:04.822175: val_loss -0.5789
+2026-12-29 04:25:04.822258: Pseudo dice [np.float32(0.929), np.float32(0.511)]
+2026-12-29 04:25:04.822411: Epoch time: 26.84 s
+2026-12-29 04:25:05.809426: 
+2026-12-29 04:25:05.809636: Epoch 238
+2026-12-29 04:25:05.809757: Current learning rate: 0.00065
+2026-12-29 04:25:32.727099: train_loss -0.722
+2026-12-29 04:25:32.727386: val_loss -0.6774
+2026-12-29 04:25:32.727476: Pseudo dice [np.float32(0.9548), np.float32(0.8416)]
+2026-12-29 04:25:32.727585: Epoch time: 26.92 s
+2026-12-29 04:25:33.720829: 
+2026-12-29 04:25:33.721227: Epoch 239
+2026-12-29 04:25:33.721391: Current learning rate: 0.0006
+2026-12-29 04:26:00.556244: train_loss -0.7167
+2026-12-29 04:26:00.556547: val_loss -0.6349
+2026-12-29 04:26:00.556640: Pseudo dice [np.float32(0.9402), np.float32(0.5708)]
+2026-12-29 04:26:00.556729: Epoch time: 26.84 s
+2026-12-29 04:26:01.600786: 
+2026-12-29 04:26:01.601014: Epoch 240
+2026-12-29 04:26:01.601138: Current learning rate: 0.00055
+2026-12-29 04:26:28.340086: train_loss -0.7271
+2026-12-29 04:26:28.340387: val_loss -0.572
+2026-12-29 04:26:28.340589: Pseudo dice [np.float32(0.927), np.float32(0.584)]
+2026-12-29 04:26:28.340713: Epoch time: 26.74 s
+2026-12-29 04:26:29.360400: 
+2026-12-29 04:26:29.360604: Epoch 241
+2026-12-29 04:26:29.360729: Current learning rate: 0.0005
+2026-12-29 04:26:56.176161: train_loss -0.7047
+2026-12-29 04:26:56.176490: val_loss -0.6071
+2026-12-29 04:26:56.176606: Pseudo dice [np.float32(0.9526), np.float32(0.5922)]
+2026-12-29 04:26:56.176698: Epoch time: 26.82 s
+2026-12-29 04:26:57.199737: 
+2026-12-29 04:26:57.200187: Epoch 242
+2026-12-29 04:26:57.200320: Current learning rate: 0.00045
+2026-12-29 04:27:23.968920: train_loss -0.7294
+2026-12-29 04:27:23.969368: val_loss -0.6722
+2026-12-29 04:27:23.969455: Pseudo dice [np.float32(0.9643), np.float32(0.8279)]
+2026-12-29 04:27:23.969570: Epoch time: 26.77 s
+2026-12-29 04:27:25.007832: 
+2026-12-29 04:27:25.008327: Epoch 243
+2026-12-29 04:27:25.008554: Current learning rate: 0.0004
+2026-12-29 04:27:51.809565: train_loss -0.714
+2026-12-29 04:27:51.809816: val_loss -0.5965
+2026-12-29 04:27:51.809910: Pseudo dice [np.float32(0.9276), np.float32(0.558)]
+2026-12-29 04:27:51.809997: Epoch time: 26.8 s
+2026-12-29 04:27:53.331455: 
+2026-12-29 04:27:53.331718: Epoch 244
+2026-12-29 04:27:53.331871: Current learning rate: 0.00035
+2026-12-29 04:28:20.313226: train_loss -0.7319
+2026-12-29 04:28:20.313682: val_loss -0.6069
+2026-12-29 04:28:20.313795: Pseudo dice [np.float32(0.9532), np.float32(0.7009)]
+2026-12-29 04:28:20.313907: Epoch time: 26.98 s
+2026-12-29 04:28:21.450393: 
+2026-12-29 04:28:21.450687: Epoch 245
+2026-12-29 04:28:21.450814: Current learning rate: 0.0003
+2026-12-29 04:28:48.493603: train_loss -0.7293
+2026-12-29 04:28:48.493943: val_loss -0.6311
+2026-12-29 04:28:48.494032: Pseudo dice [np.float32(0.9346), np.float32(0.6217)]
+2026-12-29 04:28:48.494127: Epoch time: 27.04 s
+2026-12-29 04:28:49.510133: 
+2026-12-29 04:28:49.510533: Epoch 246
+2026-12-29 04:28:49.510667: Current learning rate: 0.00024
+2026-12-29 04:29:16.426788: train_loss -0.7039
+2026-12-29 04:29:16.427052: val_loss -0.6615
+2026-12-29 04:29:16.427135: Pseudo dice [np.float32(0.9625), np.float32(0.8331)]
+2026-12-29 04:29:16.427222: Epoch time: 26.92 s
+2026-12-29 04:29:17.428355: 
+2026-12-29 04:29:17.428790: Epoch 247
+2026-12-29 04:29:17.428932: Current learning rate: 0.00019
+2026-12-29 04:29:44.248737: train_loss -0.736
+2026-12-29 04:29:44.249021: val_loss -0.601
+2026-12-29 04:29:44.249199: Pseudo dice [np.float32(0.9388), np.float32(0.4967)]
+2026-12-29 04:29:44.249294: Epoch time: 26.82 s
+2026-12-29 04:29:45.282163: 
+2026-12-29 04:29:45.282500: Epoch 248
+2026-12-29 04:29:45.282655: Current learning rate: 0.00013
+2026-12-29 04:30:12.268083: train_loss -0.7102
+2026-12-29 04:30:12.268456: val_loss -0.6082
+2026-12-29 04:30:12.268562: Pseudo dice [np.float32(0.9522), np.float32(0.5858)]
+2026-12-29 04:30:12.268658: Epoch time: 26.99 s
+2026-12-29 04:30:13.319873: 
+2026-12-29 04:30:13.320261: Epoch 249
+2026-12-29 04:30:13.320399: Current learning rate: 7e-05
+2026-12-29 04:30:40.209299: train_loss -0.7086
+2026-12-29 04:30:40.209609: val_loss -0.6726
+2026-12-29 04:30:40.209711: Pseudo dice [np.float32(0.9565), np.float32(0.503)]
+2026-12-29 04:30:40.209822: Epoch time: 26.89 s
+2026-12-29 04:30:41.639103: Training done.
+2026-12-29 04:30:41.646741: Using splits from existing split file: /workspace/nnUNet/nnUNet_preprocessed/Dataset003_Liver/splits_final.json
+2026-12-29 04:30:41.646960: The split file contains 5 splits.
+2026-12-29 04:30:41.647014: Desired fold for training: 2
+2026-12-29 04:30:41.647062: This split has 105 training and 26 validation cases.
+2026-12-29 04:30:41.647175: predicting liver_0
+2026-12-29 04:30:41.763597: liver_0, shape torch.Size([1, 375, 469, 469]), rank 0
+2026-12-29 04:31:13.023256: predicting liver_113
+2026-12-29 04:31:13.493661: liver_113, shape torch.Size([1, 669, 521, 521]), rank 0
+2026-12-29 04:32:25.238298: predicting liver_114
+2026-12-29 04:32:25.879111: liver_114, shape torch.Size([1, 677, 522, 522]), rank 0
+2026-12-29 04:33:37.644421: predicting liver_117
+2026-12-29 04:33:38.214248: liver_117, shape torch.Size([1, 669, 454, 454]), rank 0
+2026-12-29 04:34:35.119453: predicting liver_118
+2026-12-29 04:34:35.421334: liver_118, shape torch.Size([1, 640, 496, 496]), rank 0
+2026-12-29 04:35:56.482340: predicting liver_121
+2026-12-29 04:36:18.526631: liver_121, shape torch.Size([1, 694, 530, 530]), rank 0
+2026-12-29 04:37:30.105486: predicting liver_125
+2026-12-29 04:37:30.707681: liver_125, shape torch.Size([1, 615, 476, 476]), rank 0
+2026-12-29 04:38:20.124584: predicting liver_13
+2026-12-29 04:38:20.698160: liver_13, shape torch.Size([1, 605, 565, 565]), rank 0
+2026-12-29 04:39:25.166112: predicting liver_18
+2026-12-29 04:39:25.920222: liver_18, shape torch.Size([1, 676, 615, 615]), rank 0
+2026-12-29 04:40:56.582894: predicting liver_20
+2026-12-29 04:40:57.239546: liver_20, shape torch.Size([1, 459, 535, 535]), rank 0
+2026-12-29 04:41:47.324394: predicting liver_22
+2026-12-29 04:41:48.014493: liver_22, shape torch.Size([1, 808, 651, 651]), rank 0
+2026-12-29 04:44:02.171393: predicting liver_26
+2026-12-29 04:44:03.012153: liver_26, shape torch.Size([1, 468, 576, 576]), rank 0
+2026-12-29 04:44:53.246200: predicting liver_32
+2026-12-29 04:44:53.630739: liver_32, shape torch.Size([1, 139, 667, 667]), rank 0
+2026-12-29 04:45:16.420380: predicting liver_33
+2026-12-29 04:45:16.647395: liver_33, shape torch.Size([1, 135, 667, 667]), rank 0
+2026-12-29 04:45:39.034486: predicting liver_35
+2026-12-29 04:45:39.238389: liver_35, shape torch.Size([1, 124, 667, 667]), rank 0
+2026-12-29 04:45:50.802576: predicting liver_37
+2026-12-29 04:45:50.896091: liver_37, shape torch.Size([1, 122, 667, 667]), rank 0
+2026-12-29 04:46:02.357530: predicting liver_43
+2026-12-29 04:46:02.594914: liver_43, shape torch.Size([1, 155, 667, 667]), rank 0
+2026-12-29 04:46:24.986704: predicting liver_48
+2026-12-29 04:46:25.528279: liver_48, shape torch.Size([1, 610, 651, 651]), rank 0
+2026-12-29 04:48:06.243776: predicting liver_56
+2026-12-29 04:48:06.923172: liver_56, shape torch.Size([1, 478, 535, 535]), rank 0
+2026-12-29 04:48:57.016661: predicting liver_61
+2026-12-29 04:48:57.443878: liver_61, shape torch.Size([1, 482, 505, 505]), rank 0
+2026-12-29 04:49:35.936453: predicting liver_78
+2026-12-29 04:49:36.363742: liver_78, shape torch.Size([1, 495, 524, 524]), rank 0
+2026-12-29 04:50:26.440572: predicting liver_79
+2026-12-29 04:50:26.886294: liver_79, shape torch.Size([1, 441, 532, 532]), rank 0
+2026-12-29 04:51:09.924282: predicting liver_8
+2026-12-29 04:51:10.438319: liver_8, shape torch.Size([1, 541, 565, 565]), rank 0
+2026-12-29 04:52:07.932443: predicting liver_80
+2026-12-29 04:52:08.430043: liver_80, shape torch.Size([1, 434, 456, 456]), rank 0
+2026-12-29 04:52:41.356251: predicting liver_87
+2026-12-29 04:52:41.914574: liver_87, shape torch.Size([1, 717, 570, 570]), rank 0
+2026-12-29 04:54:00.931406: predicting liver_89
+2026-12-29 04:54:01.584422: liver_89, shape torch.Size([1, 613, 425, 425]), rank 0
+2026-12-29 04:58:11.381798: Validation complete
+2026-12-29 04:58:11.381920: Mean Validation Dice:  0.7431778301277427
+liver_0: max p 1.000, 0.0 MB
+liver_113: max p 1.000, 0.4 MB
+liver_114: max p 0.938, 0.0 MB
+liver_117: max p 1.000, 2.7 MB
+liver_118: max p 1.000, 0.8 MB
+liver_121: max p 0.997, 0.0 MB
+liver_125: max p 1.000, 0.0 MB
+liver_13: max p 1.000, 0.4 MB
+liver_18: max p 1.000, 0.0 MB
+liver_20: max p 1.000, 0.0 MB
+liver_22: max p 1.000, 0.1 MB
+liver_26: max p 1.000, 0.1 MB
+liver_32: max p 0.143, 0.0 MB
+liver_33: max p 1.000, 0.7 MB
+liver_35: max p 1.000, 0.3 MB
+liver_37: max p 1.000, 0.0 MB
+liver_43: max p 0.998, 5.4 MB
+liver_48: max p 1.000, 0.1 MB
+liver_56: max p 1.000, 0.6 MB
+liver_61: max p 1.000, 0.0 MB
+liver_78: max p 1.000, 0.2 MB
+liver_79: max p 1.000, 0.0 MB
+liver_8: max p 1.000, 0.1 MB
+liver_80: max p 1.000, 0.1 MB
+liver_87: max p 0.902, 0.0 MB
+liver_89: max p 0.515, 0.3 MB
+26 cases -> probs/3d_fullres/fold_2

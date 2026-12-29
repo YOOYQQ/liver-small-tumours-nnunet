@@ -1,0 +1,7 @@
+measure,n_cases,n_lesions,difference,ci_low,ci_high
+sensitivity <10 mm,71,395,-0.066,-0.115,-0.006
+sensitivity 10-20 mm,83,262,0.011,-0.027,0.062
+sensitivity 20-30 mm,50,103,-0.01,-0.045,0.021
+sensitivity >=30 mm,48,93,-0.011,-0.037,0.0
+sensitivity all,118,853,-0.029,-0.061,0.01
+false-positive regions per case,131,,-0.122,-0.618,0.382

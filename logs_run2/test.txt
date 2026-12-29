@@ -1,0 +1,126 @@
+
+############################
+INFO: You are using the old nnU-Net default plans. We have updated our recommendations. Please consider using those instead! Read more here: https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/resenc_presets.md
+############################
+
+Using device: cuda:0
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-12-28 14:14:22.303604: Using torch.compile...
+2026-12-28 14:14:25.145703: do_dummy_2d_data_aug: False
+2026-12-28 14:14:25.146289: Using splits from existing split file: /workspace/nnUNet/nnUNet_preprocessed/Dataset003_Liver/splits_final.json
+2026-12-28 14:14:25.146458: The split file contains 5 splits.
+2026-12-28 14:14:25.146526: Desired fold for training: 0
+2026-12-28 14:14:25.146574: This split has 104 training and 27 validation cases.
+using pin_memory on device 0
+using pin_memory on device 0
+
+This is the configuration used by this training:
+Configuration name: 3d_lowres
+ {'data_identifier': 'nnUNetPlans_3d_lowres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [128, 128, 128], 'median_image_size_in_voxels': [193, 205, 205], 'spacing': [2.5000803453253524, 1.9190069838141859, 1.9190069838141859], 'normalization_schemes': ['CTNormalization'], 'use_mask_for_norm': [False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.PlainConvUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_conv_per_stage': [2, 2, 2, 2, 2, 2], 'n_conv_per_stage_decoder': [2, 2, 2, 2, 2], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False, 'next_stage': '3d_cascade_fullres'} 
+
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset003_Liver', 'plans_name': 'nnUNetPlans', 'original_median_spacing_after_transp': [1.0, 0.767578125, 0.767578125], 'original_median_shape_after_transp': [432, 512, 512], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'ExperimentPlanner', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 5420.0, 'mean': 99.48018646240234, 'median': 101.0, 'min': -983.0, 'percentile_00_5': -15.0, 'percentile_99_5': 197.0, 'std': 37.13841247558594}}} 
+
+2026-12-28 14:14:27.230134: Unable to plot network architecture: nnUNet_compile is enabled!
+2026-12-28 14:14:27.303136: 
+2026-12-28 14:14:27.304983: Epoch 0
+2026-12-28 14:14:27.305216: Current learning rate: 0.01
+2026-12-28 14:15:50.998884: train_loss -0.0305
+2026-12-28 14:15:50.999140: val_loss -0.2032
+2026-12-28 14:15:50.999222: Pseudo dice [np.float32(0.7759), np.float32(0.0)]
+2026-12-28 14:15:50.999307: Epoch time: 83.7 s
+2026-12-28 14:15:50.999374: Yayy! New best EMA pseudo Dice: 0.3880000114440918
+2026-12-28 14:15:52.359205: Training done.
+2026-12-28 14:15:52.366332: Using splits from existing split file: /workspace/nnUNet/nnUNet_preprocessed/Dataset003_Liver/splits_final.json
+2026-12-28 14:15:52.366581: The split file contains 5 splits.
+2026-12-28 14:15:52.366640: Desired fold for training: 0
+2026-12-28 14:15:52.366684: This split has 104 training and 27 validation cases.
+2026-12-28 14:15:52.366949: predicting liver_101
+2026-12-28 14:15:52.381228: liver_101, shape torch.Size([1, 191, 188, 188]), rank 0
+2026-12-28 14:16:04.126046: predicting liver_11
+2026-12-28 14:16:04.140430: liver_11, shape torch.Size([1, 186, 179, 179]), rank 0
+2026-12-28 14:16:05.060048: predicting liver_112
+2026-12-28 14:16:05.073327: liver_112, shape torch.Size([1, 240, 171, 171]), rank 0
+2026-12-28 14:16:34.669558: predicting liver_115
+2026-12-28 14:16:34.691545: liver_115, shape torch.Size([1, 271, 202, 202]), rank 0
+2026-12-28 14:17:40.294367: predicting liver_12
+2026-12-28 14:17:40.305901: liver_12, shape torch.Size([1, 182, 175, 175]), rank 0
+2026-12-28 14:18:20.994837: predicting liver_120
+2026-12-28 14:18:21.014685: liver_120, shape torch.Size([1, 254, 199, 199]), rank 0
+2026-12-28 14:18:47.074018: predicting liver_128
+2026-12-28 14:18:47.088130: liver_128, shape torch.Size([1, 183, 208, 208]), rank 0
+2026-12-28 14:19:51.928536: predicting liver_17
+2026-12-28 14:19:51.949739: liver_17, shape torch.Size([1, 264, 199, 199]), rank 0
+2026-12-28 14:19:58.550302: predicting liver_19
+2026-12-28 14:19:58.564065: liver_19, shape torch.Size([1, 175, 201, 201]), rank 0
+2026-12-28 14:20:42.349961: predicting liver_24
+2026-12-28 14:20:42.360016: liver_24, shape torch.Size([1, 166, 179, 179]), rank 0
+2026-12-28 14:21:57.905700: predicting liver_25
+2026-12-28 14:21:57.917968: liver_25, shape torch.Size([1, 168, 205, 205]), rank 0
+2026-12-28 14:22:19.969053: predicting liver_27
+2026-12-28 14:22:19.987707: liver_27, shape torch.Size([1, 241, 197, 197]), rank 0
+2026-12-28 14:22:41.928937: predicting liver_3
+2026-12-28 14:22:41.943616: liver_3, shape torch.Size([1, 214, 185, 185]), rank 0
+2026-12-28 14:23:09.052051: predicting liver_38
+2026-12-28 14:23:09.059182: liver_38, shape torch.Size([1, 53, 267, 267]), rank 0
+2026-12-28 14:24:21.193995: predicting liver_40
+2026-12-28 14:24:21.205167: liver_40, shape torch.Size([1, 49, 267, 267]), rank 0
+2026-12-28 14:24:38.736389: predicting liver_41
+2026-12-28 14:24:38.742370: liver_41, shape torch.Size([1, 45, 267, 267]), rank 0
+2026-12-28 14:24:55.850500: predicting liver_42
+2026-12-28 14:24:55.857230: liver_42, shape torch.Size([1, 50, 267, 267]), rank 0
+2026-12-28 14:25:05.572557: predicting liver_44
+2026-12-28 14:25:05.582424: liver_44, shape torch.Size([1, 48, 267, 267]), rank 0
+2026-12-28 14:25:12.905999: predicting liver_5
+2026-12-28 14:25:12.927930: liver_5, shape torch.Size([1, 172, 258, 258]), rank 0
+2026-12-28 14:25:21.606363: predicting liver_51
+2026-12-28 14:25:21.634249: liver_51, shape torch.Size([1, 272, 241, 241]), rank 0
+2026-12-28 14:25:28.561896: predicting liver_52
+2026-12-28 14:25:28.588674: liver_52, shape torch.Size([1, 237, 223, 223]), rank 0
+2026-12-28 14:26:20.665357: predicting liver_58
+2026-12-28 14:26:20.676172: liver_58, shape torch.Size([1, 170, 182, 182]), rank 0
+2026-12-28 14:27:04.362115: predicting liver_64
+2026-12-28 14:27:04.375360: liver_64, shape torch.Size([1, 184, 207, 207]), rank 0
+2026-12-28 14:27:13.317863: predicting liver_70
+2026-12-28 14:27:13.325930: liver_70, shape torch.Size([1, 166, 159, 159]), rank 0
+2026-12-28 14:27:40.649188: predicting liver_75
+2026-12-28 14:27:40.660942: liver_75, shape torch.Size([1, 178, 202, 202]), rank 0
+2026-12-28 14:27:56.115721: predicting liver_77
+2026-12-28 14:27:56.129287: liver_77, shape torch.Size([1, 188, 208, 208]), rank 0
+2026-12-28 14:28:13.780096: predicting liver_82
+2026-12-28 14:28:13.794175: liver_82, shape torch.Size([1, 166, 167, 167]), rank 0
+2026-12-28 14:30:15.355157: Validation complete
+2026-12-28 14:30:15.355272: Mean Validation Dice:  0.34478321613533636
+liver_101: max p 0.037, 2.9 MB
+liver_11: max p 0.038, 4.4 MB
+liver_112: max p 0.032, 1.5 MB
+liver_115: max p 0.036, 3.7 MB
+liver_12: max p 0.032, 2.5 MB
+liver_120: max p 0.033, 0.8 MB
+liver_128: max p 0.033, 1.4 MB
+liver_17: max p 0.031, 1.5 MB
+liver_19: max p 0.037, 4.4 MB
+liver_24: max p 0.035, 1.6 MB
+liver_25: max p 0.033, 1.5 MB
+liver_27: max p 0.026, 0.6 MB
+liver_3: max p 0.037, 2.1 MB
+liver_38: max p 0.038, 3.4 MB
+liver_40: max p 0.038, 2.6 MB
+liver_41: max p 0.035, 1.4 MB
+liver_42: max p 0.036, 1.2 MB
+liver_44: max p 0.037, 1.6 MB
+liver_5: max p 0.030, 0.8 MB
+liver_51: max p 0.028, 0.4 MB
+liver_52: max p 0.030, 0.4 MB
+liver_58: max p 0.027, 0.5 MB
+liver_64: max p 0.029, 0.7 MB
+liver_70: max p 0.033, 0.2 MB
+liver_75: max p 0.031, 0.4 MB
+liver_77: max p 0.033, 0.3 MB
+liver_82: max p 0.030, 0.6 MB
+27 cases -> probs/test
