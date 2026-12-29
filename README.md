@@ -143,7 +143,7 @@ I added the two checks after seeing the planned result. In the planned analysis 
 - One dataset and one training length (250 epochs). The trade-off may differ for other organs or longer training.
 - Fold-level statistics use only n = 5 folds. Lesions within a case are not independent (the 395 small tumours sit in 71 cases), so lesion-level p-values are a guide only.
 - "Any overlap" is a lenient detection criterion; the IoU ≥ 0.5 numbers show that boundaries of small tumours are still poor in both models.
-- VRAM was logged for fold 0 only, and inference time was measured once on fold 0 cases. Neither is reported for the cascade, which also needs a 3d_lowres prediction first.
+- VRAM was logged for fold 0 only, and inference time was measured once on fold 0 cases. In the second run the cascade also needed 7.5 GB for training (checked in folds 1 and 2). Its inference time was not measured; it also needs a 3d_lowres prediction first.
 - Each configuration was trained once per fold in each run, so the confidence intervals cover differences between patients, not between trainings.
 - The planned FROC curve of 3d_fullres is not reliable above 1 false positive per case, because one case (liver_43) adds many small regions there.
 - In the cascade, the 3d_lowres predictions used for training come from models that may have seen the validation cases of that fold. This is nnU-Net's standard design.
